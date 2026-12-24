@@ -366,7 +366,10 @@ h3 { font-size: 1.2rem; }
 .lightbox-title { font-weight: 600; }
 /* 창이 사진 크기에 딱 맞는다. 긴 제목이 창을 넓히지 않게 width: 0 + min-width: 100% */
 .lightbox-meta { background: var(--card); padding-bottom: 18px; width: 0; min-width: 100%; }
-.lightbox-photo { position: relative; min-width: 200px; min-height: 200px; }
+.lightbox-photo { position: relative; min-width: 200px; min-height: 200px; overflow: hidden; }
+.lightbox-photo img { cursor: zoom-in; transform-origin: 0 0; }
+.lightbox-photo img.zoomed { cursor: grab; touch-action: none; }
+.lightbox-photo img.zoomed:active { cursor: grabbing; }
 /* 사진 비율이 바뀌어도 화살표는 화면 양쪽 같은 자리에 둔다 */
 .lightbox-photo .mini-nav { position: fixed; }
 .lightbox-photo .prev { left: max(8px, 50vw - 540px); }

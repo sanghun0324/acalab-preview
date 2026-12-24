@@ -1209,7 +1209,33 @@ function renderGallery(items) {
   let activeCategory = "academic";
   const imagesOf = (it) => it.images && it.images.length > 0 ? it.images : [it.src || it.thumb];
 
+  // 팝업 사진 확대: 누르면 2배, Ctrl+휠이나 Ctrl +/-로 조절, 확대한 뒤에는 끌어서 이동
+  const view = { s: 1, x: 0, y: 0 };
+  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  const setView = (s, x, y) => {
+    view.s = clamp(s, 1, 4);
+    view.x = clamp(x, lbImg.offsetWidth * (1 - view.s), 0);
+    view.y = clamp(y, lbImg.offsetHeight * (1 - view.s), 0);
+    lbImg.style.transform = view.s > 1 ? `translate(${view.x}px, ${view.y}px) scale(${view.s})` : "";
+    lbImg.classList.toggle("zoomed", view.s > 1);
+  };
+  // (cx, cy) 아래에 있는 부분이 제자리에 있도록 확대한다. 위치가 없으면 사진 가운데 기준
+  const zoomTo = (s, cx, cy) => {
+    const box = lbImg.parentElement.getBoundingClientRect();
+    const px = cx === undefined ? box.width / 2 : cx - box.left;
+    const py = cy === undefined ? box.height / 2 : cy - box.top;
+    const k = clamp(s, 1, 4) / view.s;
+    setView(s, px - (px - view.x) * k, py - (py - view.y) * k);
+  };
+  // 더 줄일 수 없을 때는 막지 않아서 브라우저 자체의 축소는 그대로 된다
+  const zoomBy = (e, factor, cx, cy) => {
+    if (factor <= 1 && view.s === 1) return;
+    e.preventDefault();
+    zoomTo(view.s * factor, cx, cy);
+  };
+
   const openLB = (idx) => {
+    setView(1, 0, 0);
     current = (idx + photos.length) % photos.length;
     const { it, src, n, total } = photos[current];
 
@@ -1248,12 +1274,39 @@ function renderGallery(items) {
   });
   document.addEventListener("keydown", (e) => {
     if (!lb.classList.contains("open")) return;
+    if (e.ctrlKey || e.metaKey) {
+      if (e.key === "+" || e.key === "=") zoomBy(e, 1.25);
+      if (e.key === "-") zoomBy(e, 0.8);
+      if (e.key === "0") zoomBy(e, 1 / view.s);
+      return;
+    }
     if (e.key === "Escape") closeLB();
     if (e.key === "ArrowLeft") go(-1);
     if (e.key === "ArrowRight") go(1);
   });
   btnPrev?.addEventListener("click", () => go(-1));
   btnNext?.addEventListener("click", () => go(1));
+
+  lb?.addEventListener("wheel", (e) => {
+    if (e.ctrlKey) zoomBy(e, Math.exp(-clamp(e.deltaY, -25, 25) * 0.01), e.clientX, e.clientY);
+  }, { passive: false });
+  let drag = null;
+  lbImg?.addEventListener("pointerdown", (e) => {
+    drag = { cx: e.clientX, cy: e.clientY, x: view.x, y: view.y, moved: false };
+    lbImg.setPointerCapture(e.pointerId);
+  });
+  lbImg?.addEventListener("pointermove", (e) => {
+    if (!drag || !e.buttons) return;
+    const dx = e.clientX - drag.cx, dy = e.clientY - drag.cy;
+    if (Math.hypot(dx, dy) > 5) drag.moved = true;
+    if (drag.moved && view.s > 1) setView(view.s, drag.x + dx, drag.y + dy);
+  });
+  lbImg?.addEventListener("click", (e) => {
+    if (drag?.moved) return;
+    if (view.s > 1) setView(1, 0, 0);
+    else zoomTo(2, e.clientX, e.clientY);
+  });
+  window.addEventListener("resize", () => setView(view.s, view.x, view.y));
 
   const render = () => {
     const q = (search?.value || "").trim().toLowerCase();
