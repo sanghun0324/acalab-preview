@@ -1199,18 +1199,23 @@ function renderGallery(items) {
   const lbTitle = document.getElementById("lightboxTitle");
   const lbDesc = document.getElementById("lightboxDesc");
   const lbTags = document.getElementById("lightboxTags");
+  const lbCount = document.getElementById("lightboxCount");
   const btnPrev = document.getElementById("lbPrev");
   const btnNext = document.getElementById("lbNext");
 
   let current = 0;
   let filtered = [...items];
+  let photos = []; // 화면 순서대로 펼친 모든 사진. 팝업에서 앨범 안을 넘기고, 끝나면 다음 앨범으로 이어진다
   let activeCategory = "academic";
+  const imagesOf = (it) => it.images && it.images.length > 0 ? it.images : [it.src || it.thumb];
 
-  const openLB = (idx, overrideSrc = null) => {
-    current = Math.max(0, Math.min(idx, filtered.length - 1));
-    const it = filtered[current];
+  const openLB = (idx) => {
+    current = (idx + photos.length) % photos.length;
+    const { it, src, n, total } = photos[current];
 
-    lbImg.src = overrideSrc || it.src || (it.images && it.images[0]) || "";
+    lbImg.src = src || "";
+    lbCount.textContent = total > 1 ? `${n + 1} / ${total}` : "";
+    new Image().src = photos[(current + 1) % photos.length].src || ""; // 다음 사진 미리 받기
     lbImg.alt = it.title ? it.title : "gallery image";
     lbTitle.textContent = it.title || "";
     lbDesc.textContent = it.desc || (it.date ? it.date : "");
@@ -1235,11 +1240,7 @@ function renderGallery(items) {
     lbImg.src = "";
   };
 
-  const go = (delta) => {
-    if (!filtered.length) return;
-    const next = (current + delta + filtered.length) % filtered.length;
-    openLB(next);
-  };
+  const go = (delta) => openLB(current + delta);
 
   // close handlers
   lb?.addEventListener("click", (e) => {
@@ -1267,6 +1268,7 @@ function renderGallery(items) {
     });
     // 최신순 정렬 (라이트박스 이전/다음 순서도 화면 순서와 같게)
     filtered.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    photos = filtered.flatMap(it => imagesOf(it).map((src, n, all) => ({ it, src, n, total: all.length })));
 
     grid.innerHTML = "";
     // Publications처럼 연도별 섹션으로 묶기
@@ -1288,14 +1290,15 @@ function renderGallery(items) {
       }
       return yearGrids.get(year);
     };
-    filtered.forEach((it, idx) => {
+    filtered.forEach((it) => {
       const card = document.createElement("div");
       card.className = "gallery-item";
+      const open = (n) => openLB(photos.findIndex(p => p.it === it && p.n === n));
 
       const media = document.createElement("div");
       media.className = "gallery-media";
       
-      const images = it.images && it.images.length > 0 ? it.images : [it.src || it.thumb];
+      const images = imagesOf(it);
 
       if (images.length <= 1) {
         const img = document.createElement("img");
@@ -1304,7 +1307,7 @@ function renderGallery(items) {
         img.loading = "lazy";
         img.decoding = "async";
         setThumb(img, images[0]);
-        img.addEventListener("click", () => openLB(idx, images[0]));
+        img.addEventListener("click", () => open(0));
         media.appendChild(img);
       } else {
         const slider = document.createElement("div");
@@ -1313,14 +1316,14 @@ function renderGallery(items) {
         const track = document.createElement("div");
         track.className = "gallery-mini-track";
         
-        images.forEach((imgSrc) => {
+        images.forEach((imgSrc, n) => {
           const img = document.createElement("img");
           img.className = "gallery-thumb";
           img.style.display = "block"; // img 태그의 기본 inline 속성 여백 제거
           img.loading = "lazy";
           img.decoding = "async";
           setThumb(img, imgSrc);
-          img.addEventListener("click", () => openLB(idx, imgSrc));
+          img.addEventListener("click", () => open(n));
           track.appendChild(img);
         });
         
