@@ -1168,10 +1168,13 @@ function renderMembers(members) {
   }
 }
 
-// 카드에는 thumb/의 작은 사진을 쓰고, 아직 없으면 원래 사진을 보여준다 (tools/gallery/resize.ps1로 생성)
+// 같은 사진의 다른 크기: thumb/(카드), large/(확대). tools/gallery/resize.ps1로 생성
+const photoIn = (dir, src = "") => src.replace(/([^/]+)$/, dir + "/$1");
+
+// 카드에는 thumb/의 작은 사진을 쓰고, 아직 없으면 원래 사진을 보여준다
 function setThumb(img, src = "") {
   img.addEventListener("error", () => { img.src = src; }, { once: true });
-  img.src = src.replace(/([^/]+)$/, "thumb/$1");
+  img.src = photoIn("thumb", src);
 }
 
 function renderGallery(items) {
@@ -1212,7 +1215,17 @@ function renderGallery(items) {
   // 팝업 사진 확대: 누르면 2배, Ctrl+휠이나 Ctrl +/-로 조절, 확대한 뒤에는 끌어서 이동
   const view = { s: 1, x: 0, y: 0 };
   const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  // 확대할 때만 고화질을 받아서 바꾼다. 원래 작은 사진은 large/가 없으니 그대로 둔다
+  const loadLarge = () => {
+    const { src } = photos[current];
+    const large = new Image();
+    large.src = photoIn("large", src);
+    large.decode().then(() => {
+      if (lb.classList.contains("open") && photos[current]?.src === src) lbImg.src = large.src;
+    }, () => {});
+  };
   const setView = (s, x, y) => {
+    if (view.s === 1 && s > 1 && !lbImg.src.includes("/large/")) loadLarge();
     view.s = clamp(s, 1, 4);
     view.x = clamp(x, lbImg.offsetWidth * (1 - view.s), 0);
     view.y = clamp(y, lbImg.offsetHeight * (1 - view.s), 0);

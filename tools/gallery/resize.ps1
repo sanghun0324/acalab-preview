@@ -1,10 +1,12 @@
 # Run after adding photos to assets/img/gallery (Windows):
 #   powershell -ExecutionPolicy Bypass -File tools/gallery/resize.ps1
-# Shrinks photos to 1920px in place and writes card-size copies to thumb/. Re-encoding also drops GPS tags.
+# Shrinks photos to 1920px in place, and writes card-size copies to thumb/ and 3840px copies for zooming to large/.
+# Re-encoding also drops GPS tags.
 $ErrorActionPreference = "Stop"
 Add-Type -AssemblyName System.Drawing
 $dir = Resolve-Path (Join-Path $PSScriptRoot "..\..\assets\img\gallery")
 $thumbs = (New-Item -ItemType Directory -Force (Join-Path $dir "thumb")).FullName
+$larges = (New-Item -ItemType Directory -Force (Join-Path $dir "large")).FullName
 $jpeg = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object MimeType -eq "image/jpeg"
 $opts = New-Object Drawing.Imaging.EncoderParameters 1
 $opts.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality), 82L
@@ -35,7 +37,10 @@ Get-ChildItem $dir -File | Where-Object Extension -match '^\.jpe?g$' | ForEach-O
       # Cards crop to about 400x230, so cover 800x534 for sharp screens.
       Save-Scaled $img ([Math]::Min(1.0, [Math]::Max(800 / $img.Width, 534 / $img.Height))) $thumb
     }
-    if ($long -gt 1920) { Save-Scaled $img (1920 / $long) "$($_.FullName).new" }
+    if ($long -gt 1920) {
+      Save-Scaled $img ([Math]::Min(1.0, 3840 / $long)) (Join-Path $larges $_.Name)
+      Save-Scaled $img (1920 / $long) "$($_.FullName).new"
+    }
   } finally { $img.Dispose() }
   if (Test-Path -LiteralPath "$($_.FullName).new") { Move-Item -Force -LiteralPath "$($_.FullName).new" $_.FullName }
 }
