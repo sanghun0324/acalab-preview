@@ -1227,9 +1227,8 @@ function renderGallery(items) {
     const k = clamp(s, 1, 4) / view.s;
     setView(s, px - (px - view.x) * k, py - (py - view.y) * k);
   };
-  // 더 줄일 수 없을 때는 막지 않아서 브라우저 자체의 축소는 그대로 된다
+  // 팝업이 열려 있는 동안에는 항상 막아서 뒤의 사이트가 같이 확대·축소되지 않게 한다
   const zoomBy = (e, factor, cx, cy) => {
-    if (factor <= 1 && view.s === 1) return;
     e.preventDefault();
     zoomTo(view.s * factor, cx, cy);
   };
