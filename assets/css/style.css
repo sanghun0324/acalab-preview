@@ -1016,7 +1016,7 @@ h3{margin:0 0 8px; font-size:18px}
 
 .lightbox-panel{
   position:relative;
-  width:min(980px, calc(100vw - 28px));
+  width:fit-content;
   margin: 36px auto;
   background: var(--card);
   border:1px solid var(--line);
@@ -1041,11 +1041,9 @@ h3{margin:0 0 8px; font-size:18px}
 }
 
 .lightbox-panel img{
-  width:100%;
+  max-width: min(980px, calc(100vw - 28px));
   max-height: 62vh;
-  object-fit: contain;
   display:block;
-  background: #0b1024;
 }
 
 .lightbox-meta{
