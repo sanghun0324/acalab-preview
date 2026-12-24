@@ -1,0 +1,139 @@
+{
+  "pi": [
+    {
+      "name": "Seungkyu Choi",
+      "role": "Assistant Professor",
+      "bio": "Research interests: \n\t● SoC/FPGA \n\t● AI accelerators \n\t● Memory systems.",
+      "email": "seungkc@yonsei.ac.kr",
+      "photo": "assets/img/members/mine.jpg",
+      "links": [
+        { "label": "More About Me", "href": "pi.html" },
+        { "label": "Scholar", "href": "https://scholar.google.com/citations?user=695LLAUAAAAJ&hl=ko" }
+      ]
+    }
+  ],
+  "students": [
+    {
+      "name": "Junyoung Park",
+      "role": "M.S. Student",
+      "bio": "• Topic: \nAI accelerator design, RAG systems",
+      "email": "pjy991207@khu.ac.kr",
+      "photo": "assets/img/members/jypark.jpg",
+      "links": []
+    },
+    {
+      "name": "Jiyun Han",
+      "role": "M.S. Student",
+      "bio": "• Topic: \nLLM acceleration, KV cache optimization",
+      "email": "hjy0013@khu.ac.kr",
+      "photo": "assets/img/members/jyhan.jpg",
+      "links": []
+    },
+    {
+      "name": "Yeonsik Park",
+      "role": "Ph.D. Student",
+      "email": "howoldpark@yonsei.ac.kr",
+      "photo": "assets/img/members/yspark.jpg",
+      "links": [],
+      "interests": ["LLM quantization", "Efficient AI system"],
+      "cardInterests": ["LLM quantization", "Efficient AI system"],
+      "github": "https://github.com/yeonsik710",
+      "linkedin": "https://www.linkedin.com/in/yeonsik-park-865676342/",
+      "scholar": "https://scholar.google.com/citations?user=11AyG6UAAAAJ"
+    },
+    {
+      "name": "Hyeonseong Kim",
+      "role": "M.S. Student",
+      "email": "hsyoun2222@khu.ac.kr",
+      "photo": "assets/img/members/hskim.jpg",
+      "aliases": ["Hyeonsung Kim"],
+      "links": [],
+      "interests": ["AI accelerator design", "Vector database acceleration"],
+      "cardInterests": ["AI accelerator design", "Vector database acceleration"],
+      "about": "My research interests lie at the intersection of computer architecture and AI systems. I focus on accelerating vector search and improving the efficiency of LLM inference through algorithmic and architectural optimizations."
+    },
+    {
+      "name": "Myeongjin Kim",
+      "role": "M.S. Student",
+      "email": "kimj@khu.ac.kr",
+      "photo": "assets/img/members/mjkim.jpg",
+      "links": [],
+      "aliases": ["[TEST] M. Kim"],
+      "interests": ["LLM acceleration", "SW-HW Co-design"],
+      "cardInterests": ["LLM acceleration", "SW-HW Co-design"]
+    },
+    {
+      "name": "Bugun Hwang",
+      "role": "M.S. Student",
+      "bio": "• Topic: \nAI accelerator design, KAN acceleration",
+      "email": "qnrjs1122@yonsei.ac.kr",
+      "photo": "assets/img/members/bghwang.jpg",
+      "links": []
+    },
+    {
+      "name": "Wonwoo Lee",
+      "role": "M.S. Student",
+      "bio": "• Topic: \nSW-HW Co-design, On-device AI",
+      "email": "wonwoo39@yonsei.ac.kr",
+      "photo": "assets/img/members/wwlee.jpg",
+      "links": []
+    },
+    {
+      "name": "Sanghun Kang",
+      "role": "M.S. Student",
+      "bio": "• Topic: \nLLM acceleration, SW-HW Co-design",
+      "email": "sanghun2025@yonsei.ac.kr",
+      "photo": "assets/img/members/shkang.jpg",
+      "links": []
+    },
+    {
+      "name": "Jungi Kim",
+      "role": "M.S. Student",
+      "bio": "• Topic: \nSW-HW Co-design, Memory-Centric Architecture",
+      "email": "rlawnsrl6@yonsei.ac.kr",
+      "photo": "assets/img/members/jgkim.jpg",
+      "links": []
+    },
+    {
+      "name": "Soomin Nam",
+      "role": "M.S./Ph.D. Integrated",
+      "email": "sarahsmnam@yonsei.ac.kr",
+      "photo": "assets/img/members/smnam.jpg",
+      "links": [],
+      "interests": ["LLM acceleration", "KV cache optimization"],
+      "cardInterests": ["LLM acceleration", "KV cache optimization"]
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Seongjoon Cho",
+      "role": "M.S.",
+      "bio": " Graduated 2026.08",
+      "photo": "assets/img/members/sjcho.jpg",
+      "links": []
+    },
+    {
+      "name": "Minje Park",
+      "role": "M.S.",
+      "bio": " Graduated 2026.08",
+      "photo": "assets/img/members/mjpark.jpg",
+      "links": []
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

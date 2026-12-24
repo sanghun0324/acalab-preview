@@ -1,0 +1,491 @@
+[
+  {
+    "year": 2027,
+    "date": "2026-11",
+    "region": "international",
+    "type": "conference",
+    "title": "HF4: A Hyperbolic Number Format for Accurate and Multiplier-Free Low-Precision LLM Inference",
+    "authors": "Myeongjin Kim, Hyeonseong Kim, Jiyun Han and Seungkyu Choi",
+      "venueDisplay": "IEEE International Symposium on High-Performance Computer Architecture (HPCA2027)",
+      "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/xxx" }
+    ]
+  },
+  {
+    "year": 2026,
+    "date": "2026-12",
+    "region": "international",
+    "type": "journal",
+    "title": "L-Precon: A Precision-Convertible Architecture for Accelerating Quantized Large Language Models with Various Precision Levels",
+    "authors": "Hyeonseong Kim, Sanghun Kang, Jiyun Han and Seungkyu Choi",
+    "venueDisplay": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)",
+    "marks": ["top-tier", "scie"],
+    "links": []
+  },
+  {
+    "year": 2026,
+    "date": "2026-11",
+    "region": "domestic",
+    "type": "conference",
+    "title": "Analysis of DRAM Data Placement under Compressed Vector Footprint and Query Concurrency in Graph-based ANNS",
+    "authors": "Jungi Kim and Seungkyu Choi",
+    "venueDisplay": "Fall Annual Conference of the Institute of Electronics and Information Engineers (IEIE-fall)",
+    "marks": ["outstanding-paper-award"],
+    "links": []
+  },
+  {
+    "year": 2026,
+    "date": "2026-11",
+    "region": "domestic",
+    "type": "conference",
+    "title": "Entropy-Adaptive Visual Token Pruning for Efficient Vision-Language Models",
+    "authors": "Minje Park, Myeongjin Kim and Seungkyu Choi",
+    "venueDisplay": "Fall Annual Conference of the Institute of Electronics and Information Engineers (IEIE-fall)",
+    "marks": ["outstanding-student-paper-award"],
+    "links": []
+  },
+  {
+    "year": 2026,
+    "date": "2026-11",
+    "region": "domestic",
+    "type": "conference",
+    "title": "FPGA Implementation of a Mixed-Precision Accelerator for Efficient Quantized Model Inference",
+    "authors": "Sanghun Kang, Hyeonseong Kim and Seungkyu Choi",
+    "venueDisplay": "Fall Annual Conference of the Institute of Electronics and Information Engineers (IEIE-fall)",
+    "marks": [],
+    "links": []
+  },
+  {
+    "year": 2026,
+    "date": "2026-07",
+    "region": "international",
+    "type": "conference",
+    "title": "MeltKV: Memory-Aligned KV Cache Compression via Variable-Bit Packed Vector Quantization for Long-Context LLMs",
+    "authors": "Jiyun Han, Seongjoon Cho and Seungkyu Choi",
+      "venueDisplay": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD2026)",
+      "marks": ["top-tier", "cs"],
+    "links": [{ "label": "DOI", "href": "https://arxiv.org/abs/2611.18652" }]
+  },
+  {
+    "year": 2026,
+    "date": "2026-07",
+    "region": "international",
+    "type": "conference",
+    "title": "FALCON: A CORDIC-based FlashAttention Accelerator for On-Device Long-Context LLM Inference",
+    "authors": "Junyoung Park, Seongjoon Cho and Seungkyu Choi",
+      "venueDisplay": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD2026)",
+      "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1145/3831252.3834092" }
+    ]
+  },
+  {
+    "year": 2026,
+    "date": "2026-06",
+    "region": "international",
+    "type": "journal",
+    "title": "BAGS: A Bit-Partitioned Quantization-Aware Architecture for Accelerating Graph-Based Approximate Nearest Neighbor Search",
+    "authors": "Seongjoon Cho, Junyoung Park, Minje Park and Seungkyu Choi",
+    "venueDisplay": "Journal of Systems Architecture (JSA)",
+    "volume": "178",
+    "issue": "103897",
+    "pubDate": "September 2026",
+    "marks": ["scie-q1"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1016/j.sysarc.2026.103897" }
+    ]
+  },
+  {
+    "year": 2026,
+    "date": "2026-05",
+    "region": "international",
+    "type": "conference",
+    "title": "L<sup>2</sup>Mersit: A Scaling-Free Sub-8-bit Data Format for On-Device Reliable Large Language Model Serving",
+    "authors": "Myeongjin Kim*, Hyeonseong Kim*, Ik Joon Chang and Seungkyu Choi",
+    "venueDisplay": "IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED2026)",
+    "marks": ["Best-Paper-Award", "major", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://dl.acm.org/doi/10.1145/3816440.3818527" }
+    ]
+  },
+  {
+    "year": 2026,
+    "date": "2026-02",
+    "region": "international",
+    "type": "conference",
+    "title": "LOHA: A Latency-Optimized CPU-Storage Hybrid Architecture for Billion-Scale Graph-based Vector Similarity Search",
+    "authors": "Seongjoon Cho, Junyoung Park, Donghyun Kang, Moohyeon Nam, Hongchan Roh, Se-Hyun Yang, Moo-Kyoung Chung and Seungkyu Choi",
+    "venueDisplay": "ACM/IEEE Design Automation Conference (DAC2026)",
+    "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://dl.acm.org/doi/10.1145/3770743.3804187" }
+    ]
+  },
+  {
+    "year": 2026,
+    "date": "2026-01",
+    "region": "international",
+    "type": "conference",
+    "title": "SERQ: Saliency-Aware Low-Rank Error Reconstruction for LLM Quantization",
+    "authors": "Yeonsik Park, Hyeonseong Kim and Seungkyu Choi",
+    "venueDisplay": "International Conference on Learning Representations (ICLR2026)",
+    "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.48550/arXiv.2603.08185" }
+    ]
+  },
+  {
+    "year": 2026,
+    "date": "2025-12",
+    "region": "international",
+    "type": "journal",
+    "title": "Q-VESA: Accelerating Quantization-Aware Vector Search for Fast Retrieval in Prompt Engineering",
+    "authors": "Seongjoon Cho, Junyoung Park, Donghyun Kang, Moohyeon Nam, Hongchan Roh, Moo-Kyoung Chung, Se-Hyun Yang and Seungkyu Choi",
+    "venueDisplay": "IEEE Transactions on Computers (TC)",
+    "volume": "75",
+    "issue": "3",
+    "pages": "1028-1042",
+    "pubDate": "March 2026",
+    "marks": ["top-tier", "scie"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/TC.2025.3644935" }
+    ]
+  },
+  {
+    "year": 2025,
+    "date": "2025-11",
+    "region": "domestic",
+    "type": "conference",
+    "title": "Accelerating Graph-based Vector Similarity Search via Bit-Partitioned Quantization Scheme",
+    "authors": "Seongjoon Cho, Junyoung Park and Seungkyu Choi",
+    "venueDisplay": "Fall Annual Conference of the Institute of Electronics and Information Engineers (IEIE-fall)",
+    "pages": "1691–1695",
+    "marks": ["outstanding-student-paper-award"],
+    "links": [{ "label": "Paper", "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12551358" }]
+  },
+  {
+    "year": 2025,
+    "date": "2025-06",
+    "region": "domestic",
+    "type": "conference",
+    "title": "Low-Precision Hardware Accelerator for HNSW-Based Approximate Nearest Neighbor Search",
+    "authors": "Junyoung Park, Soomin Lee, Somin Jeon and Seungkyu Choi",
+    "venueDisplay": "Summer Annual Conference of the Institute of Electronics and Information Engineers (IEIE-summer)",
+    "pages": "1904–1908",
+    "marks": [],
+    "links": []
+  },
+  {
+    "year": 2025,
+    "date": "2025-06",
+    "region": "domestic",
+    "type": "conference",
+    "title": "Data-aware Sparsity for ViT: Efficient Algorithm-HW Co-design With Windowed Attention",
+    "authors": "Yeonsik Park, Myeongjin Kim, Minje Park and Seungkyu Choi",
+    "venueDisplay": "Summer Annual Conference of the Institute of Electronics and Information Engineers (IEIE-summer)",
+    "marks": [],
+    "links": []
+  },
+  {
+    "year": 2025,
+    "date": "2025-7",
+    "region": "international",
+    "type": "journal",
+    "title": "Accelerating On-Device Visual Task Adaptation by Exploiting Hybrid Sparsity in DNN Training",
+    "authors": "Minje Park, Yeonsik Park and Seungkyu Choi",
+    "venueDisplay": "Journal of Systems Architecture (JSA)",
+    "volume": "168",
+    "issue": "103535",
+    "pubDate": "November 2025",
+    "marks": ["scie-q1"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1016/j.sysarc.2025.103535" }
+    ]
+  },
+  {
+    "year": 2025,
+    "date": "2025-06",
+    "region": "international",
+    "type": "conference",
+    "title": "Precon: A Precision-Convertible Architecture for Accelerating Quantized Deep Learning Models across Various Domains Including LLMs",
+    "authors": "Jongwoo Park*, Hyeonsung Kim*, Jiyun Han and Seungkyu Choi",
+    "venueDisplay": "ACM/IEEE Design Automation Conference (DAC2025)",
+    "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/DAC63849.2025.11133184" }
+    ]
+  },
+  {
+    "year": 2024,
+    "region": "international",
+    "type": "journal",
+    "title": "PABLO: A Variation-Robust PIM Architecture for Bulk Bitwise Logical Operations in DRAM",
+    "authors": "Minh-Son Le, Thanh-Dat Nguyen, Jeong-Hoan Park, Seungkyu Choi, and Ik-Joon Chang",
+    "venueDisplay": "IEEE Transactions on Emerging Topics in Computing (TETC)",
+    "volume": "13",
+    "issue": "4",
+    "pages": "1424-1439",
+    "pubDate": "October 2024",
+    "marks": ["major", "scie-q1"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/TETC.2024.3486348" }
+    ]
+  },
+  {
+    "year": 2024,
+    "region": "international",
+    "type": "journal",
+    "title": "A 33.06 Gb/s Reconfigurable Galois Field oFEC Decoder for Optical Inter-Satellite Communication",
+    "authors": "Xiangdong Wei, Yufan Yue, Seungkyu Choi, Tutu Ajayi, Ronald Dreslinski, David Blaauw, and Hun-Seok Kim",
+    "venueDisplay": "IEEE Solid-State Circuits Letters (SSC-L)",
+    "volume": "7",
+    "pages": "331-334",
+    "pubDate": "October 2024",
+    "marks": ["major"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/LSSC.2024.3486234" }
+    ]
+  },
+  {
+    "year": 2024,
+    "region": "international",
+    "type": "conference",
+    "title": "ParaBase: A Configurable Parallel Baseband Processor for Ultra-High-Speed Inter-Satellite Optical Communications",
+    "authors": "Seungkyu Choi, Huanshihong Deng, Kuan-Yu Chen, Yufan Yue, David Blaauw, and Hun-Seok Kim",
+    "venueDisplay": "IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED2024)",
+    "marks": ["major", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1145/3665314.3673174" }
+    ]
+  },
+  {
+    "year": 2024,
+    "region": "international",
+    "type": "conference",
+    "title": "MERSIT: A Hardware-Efficient 8-bit Data Format with Enhanced Post-Training Quantization DNN",
+    "authors": "Nguyen-Dong Ho, Gyujun Jeong, Cheol-Min Kang, Seungkyu Choi, and Ik-Joon Chang",
+    "venueDisplay": "ACM/IEEE Design Automation Conference (DAC2024)",
+    "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1145/3649329.3655907" }
+    ]
+  },
+  {
+    "year": 2023,
+    "region": "international",
+    "type": "conference",
+    "title": "SONA: An Accelerator for Transform-Domain Neural Networks with Sparse-Orthogonal Weights",
+    "authors": "Pierre Abillama, Zichen Fan, Yu Chen, Hyochan An, Qirui Zhang, Seungkyu Choi, David Blaauw, Dennis Sylvester, and Hun-Seok Kim",
+    "venueDisplay": "IEEE International Conference on Application-specific Systems, Architectures, and Processors (ASAP2023)",
+    "marks": ["Best-Paper-Award", "major"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1145/3489517.3530455" }
+    ]
+  },
+  {
+    "year": 2023,
+    "region": "international",
+    "type": "journal",
+    "title": "Accelerating On-Device DNN Training Workloads via Runtime Convergence Monitor",
+    "authors": "Seungkyu Choi, Jaekang Shin, Lee-Sup Kim",
+    "venueDisplay": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)",
+    "volume": "42",
+    "issue": "5",
+    "pages": "1574-1587",
+    "pubDate": "May 2023",
+    "marks": ["top-tier", "scie"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/TCAD.2022.3206394" }
+    ]
+  },
+  {
+    "year": 2023,
+    "region": "international",
+    "type": "journal",
+    "title": "Energy-Efficient CNN Personalized Training by Adaptive Data Reformation",
+    "authors": "Youngbeom Jung, Hyeonuk Kim, Seungkyu Choi, Jaekang Shin, and Lee-Sup Kim",
+    "venueDisplay": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)",
+    "volume": "42",
+    "issue": "1",
+    "pages": "332-336",
+    "pubDate": "January 2023",
+    "marks": ["top-tier", "scie"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/TCAD.2022.3170845" }
+    ]
+  },
+  {
+    "year": 2022,
+    "region": "international",
+    "type": "conference",
+    "title": "Algorithm/Architecture Co-Design for Energy-Efficient Acceleration of Multi-Task DNN",
+    "authors": "Jaekang Shin, Seungkyu Choi, Jongwoo Ra, and Lee-Sup Kim",
+    "venueDisplay": "ACM/IEEE Design Automation Conference (DAC2022)",
+    "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1145/3489517.3530455" }
+    ]
+  },
+  {
+    "year": 2022,
+    "region": "international",
+    "type": "journal",
+    "title": "A Deep Neural Network Training Architecture with Inference-aware Heterogeneous Data-type",
+    "authors": "Seungkyu Choi, Jaekang Shin, and Lee-Sup Kim",
+    "venueDisplay": "IEEE Transactions on Computers (TC)",
+    "volume": "71",
+    "issue": "5",
+    "pages": "1216-1229",
+    "pubDate": "May 2022",
+    "marks": ["top-tier", "scie"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/TC.2021.3078316" }
+    ]
+  },
+  {
+    "year": 2022,
+    "region": "international",
+    "type": "journal",
+    "title": "Rare Computing: Removing Redundant Multiplications from Sparse and Repetitive Data in Deep Neural Networks",
+    "authors": "Kangkyu Park, Seungkyu Choi, Youngjae Choi, and Lee-Sup Kim",
+    "venueDisplay": "IEEE Transactions on Computers (TC)",
+    "volume": "71",
+    "issue": "4",
+    "pages": "795-808",
+    "pubDate": "April 2022",
+    "marks": ["top-tier", "scie"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/TC.2021.3063269" }
+    ]
+  },
+  {
+    "year": 2021,
+    "region": "international",
+    "type": "conference",
+    "title": "A Convergence Monitoring Method for DNN Training of On-device Task Adaptation",
+    "authors": "Seungkyu Choi, Jaekang Shin, and Lee-Sup Kim",
+    "venueDisplay": "IEEE/ACM International Conference on Computer-Aided Design (ICCAD2021)",
+    "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/ICCAD51958.2021.9643522" }
+    ]
+  },
+  {
+    "year": 2020,
+    "region": "international",
+    "type": "journal",
+    "title": "An Energy-Efficient Deep Convolutional Neural Network Training Accelerator for In Situ Personalization on Smart Devices",
+    "authors": "Seungkyu Choi, Jaehyeong Sim, Myeonggu Kang, Yeongjae Choi, Hyeonuk Kim, and Lee-Sup Kim",
+    "venueDisplay": "IEEE Journal of Solid-State Circuits (JSSC)",
+    "volume": "55",
+    "issue": "10",
+    "pages": "2691-2702",
+    "pubDate": "October 2020",
+    "marks": ["top-tier", "scie-q1"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/JSSC.2020.3005786" }
+    ]
+  },
+  {
+    "year": 2020,
+    "region": "international",
+    "type": "conference",
+    "title": "A Pragmatic Approach to On-Device Incremental Learning System with Selective Weight Updates",
+    "authors": "Jaekang Shin, Seungkyu Choi, Yeongjae Choi, and Lee-Sup Kim",
+    "venueDisplay": "ACM/IEEE Design Automation Conference (DAC2020)",
+    "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/DAC18072.2020.9218507" }
+    ]
+  },
+  {
+    "year": 2019,
+    "region": "international",
+    "type": "conference",
+    "title": "A 47.4µJ/epoch Trainable Deep Convolutional Neural Network Accelerator for In-Situ Personalization on Smart Devices",
+    "authors": "Seungkyu Choi, Jaehyeong Sim, Myeonggu Kang, Yeongjae Choi, Hyeonuk Kim, and Lee-Sup Kim",
+    "venueDisplay": "IEEE Asian Solid-State Circuits Conference (A-SSCC2019)",
+    "marks": ["major"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/A-SSCC47793.2019.9056972" }
+    ]
+  },
+  {
+    "year": 2019,
+    "region": "international",
+    "type": "conference",
+    "title": "Compressing Sparse Ternary Weight Convolutional Neural Networks for Efficient Hardware Acceleration",
+    "authors": "Hyeonwook Wi, Hyeonuk Kim, Seungkyu Choi, and Lee-Sup Kim",
+    "venueDisplay": "IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED2019)",
+    "marks": ["major", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/ISLPED.2019.8824855" }
+    ]
+  },
+  {
+    "year": 2019,
+    "region": "international",
+    "type": "conference",
+    "title": "An Optimized Design Technique of Low-bit Neural Network Training for Personalization on IoT Devices",
+    "authors": "Seungkyu Choi, Jaekang Shin, Yeongjae Choi, and Lee-Sup Kim",
+    "venueDisplay": "ACM/IEEE Design Automation Conference (DAC2019)",
+    "marks": ["top-tier", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1145/3316781.3317769" }
+    ]
+  },
+  {
+    "year": 2018,
+    "region": "international",
+    "type": "conference",
+    "title": "TrainWare: A Memory Optimized Weight Update Architecture for On-Device Convolutional Neural Network Training",
+    "authors": "Seungkyu Choi, Jaehyeong Sim, Myeonggu Kang, and Lee-Sup Kim",
+    "venueDisplay": "IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED2018)",
+    "marks": ["major", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1145/3218603.3218625" }
+    ]
+  },
+  {
+    "year": 2017,
+    "region": "international",
+    "type": "journal",
+    "title": "Energy-Efficient Design of Processing Element for Convolutional Neural Network",
+    "authors": "Yeongjae Choi, Dongmyung Bae, Jaehyeong Sim, Seungkyu Choi, Minhye Kim, and Lee-Sup Kim",
+    "venueDisplay": "IEEE Transactions on Circuits and Systems II: Express Briefs (T-CAS II)",
+    "volume": "64",
+    "issue": "11",
+    "pages": "1332-1336",
+    "pubDate": "November 2017",
+    "marks": ["major", "scie"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/TCSII.2017.2691771" }
+    ]
+  },
+  {
+    "year": 2017,
+    "region": "international",
+    "type": "conference",
+    "title": "SENIN: An Energy-efficient Sparse Neuromorphic System with On-chip Learning",
+    "authors": "Myung-Hoon Choi, Seungkyu Choi, Jaehyeong Sim, and Lee-Sup Kim",
+    "venueDisplay": "IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED2017)",
+    "marks": ["major", "cs"],
+    "links": [
+      { "label": "DOI", "href": "https://doi.org/10.1109/ISLPED.2017.8009174" }
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+

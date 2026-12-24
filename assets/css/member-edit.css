@@ -1,0 +1,67 @@
+/* 멤버 프로필 편집 페이지 (edit.html). 카드 모양은 refinement.css의 .member-detail을 그대로 쓴다 */
+.nav .theme-toggle { margin-left: auto; } /* 이 페이지는 상단 메뉴가 없다 */
+.me-lead { margin: 8px 0 0; color: var(--muted); }
+.me-group { margin: 28px 0 12px; font-size: 1rem; font-weight: 600; }
+.me-picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
+.me-pick { display: flex; flex-direction: column; gap: 10px; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: border-color .15s ease; }
+.me-pick:hover, .me-pick:focus-visible { border-color: var(--blue); outline: none; }
+.me-pick img, .me-pick .avatar { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 5px; }
+.me-pick strong { font-size: .9375rem; font-weight: 600; }
+
+/* 졸업생: 접어 두고, 펼치면 사진 없이 이름만 */
+.me-fold { margin-top: 28px; border-top: 1px solid var(--line); }
+.me-fold summary { padding: 14px 4px; font-size: 1rem; font-weight: 600; cursor: pointer; }
+.me-fold summary:hover { color: var(--blue); }
+.me-fold summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.member-detail.me-nophoto { grid-template-columns: minmax(0, 1fr); }
+
+/* 입력칸: 평소엔 글처럼 보이고, 올리거나 누르면 칸이 드러난다 */
+.me-field { display: block; width: 100%; box-sizing: border-box; padding: 7px 10px; border: 1px dashed var(--line); border-radius: 6px; background: transparent; color: var(--text); font: inherit; line-height: 1.7; transition: border-color .15s ease, background .15s ease; }
+.me-field::placeholder { color: var(--muted); opacity: .75; }
+.me-field:hover { border-color: var(--blue-light); }
+.me-field:focus { border: 1px solid var(--blue); background: var(--card); outline: 2px solid var(--blue-soft); }
+.me-field.is-bad { border: 1px solid #d64545; }
+textarea.me-field { min-height: 150px; resize: none; overflow: hidden; color: var(--muted); }
+textarea.me-field:focus { color: var(--text); }
+.me-note { margin: 8px 0 0; font-size: .8125rem; color: var(--muted); }
+
+.me-social { padding: 0; cursor: pointer; }
+.me-social.is-empty { border-style: dashed; opacity: .55; }
+.me-social[aria-expanded="true"] { border: 2px solid var(--blue); opacity: 1; }
+.me-link { display: grid; grid-template-columns: 120px minmax(0, 1fr); align-items: center; gap: 10px; margin-top: 12px; max-width: 620px; }
+.me-link[hidden] { display: none; }
+.me-link label { font-size: .875rem; font-weight: 600; }
+
+.me-edu { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.me-edu li { display: grid; grid-template-columns: minmax(0, 1fr) 210px 36px; gap: 8px; }
+.me-edu.me-interests li { grid-template-columns: auto minmax(0, 1fr) 36px; align-items: stretch; }
+.me-check { display: inline-flex; align-items: center; gap: 6px; padding-right: 4px; font-size: .8125rem; color: var(--muted); white-space: nowrap; cursor: pointer; }
+.me-check input { width: 17px; height: 17px; margin: 0; accent-color: #1f5fc4; }
+.me-check.is-off { opacity: .45; cursor: default; }
+.me-del { border: 1px solid var(--line); border-radius: 6px; background: transparent; color: var(--muted); font-size: 1.1rem; cursor: pointer; }
+.me-del:hover { color: #d64545; border-color: #d64545; }
+
+.me-btn { padding: 9px 16px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--text); font: inherit; font-size: .9375rem; font-weight: 500; cursor: pointer; }
+.me-btn:hover { border-color: var(--blue); }
+.me-btn:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.me-btn:disabled { opacity: .55; cursor: default; }
+.me-btn.primary { border-color: #1f5fc4; background: #1f5fc4; color: #fff; }
+.me-btn.primary:hover { background: #184fa6; }
+.me-add { margin-top: 10px; padding: 6px 12px; font-size: .875rem; }
+
+.me-bar { position: sticky; bottom: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 20px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px 8px 0 0; background: var(--card); box-shadow: 0 -6px 20px #0d284d14; }
+.me-status { flex: 1 1 240px; min-width: 0; margin: 0; font-size: .9375rem; color: var(--muted); }
+.me-status.ok { color: #18794e; font-weight: 500; }
+.me-status.bad { color: #c93636; font-weight: 500; }
+[data-theme="dark"] .me-status.ok { color: #6fd6a3; }
+[data-theme="dark"] .me-status.bad { color: #ff9a9a; }
+.me-code { width: 150px; }
+@media (max-width: 640px) {
+  .me-edu li { grid-template-columns: minmax(0, 1fr) 36px; padding-bottom: 8px; }
+  .me-edu .me-desc { grid-column: 1 / -1; }
+  .me-check { grid-column: 1 / -1; grid-row: 2; }
+  .me-edu.me-interests li { grid-template-columns: minmax(0, 1fr) 36px; }
+  .me-link { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .me-code { flex: 1 1 100%; width: 100%; }
+  .me-bar .me-btn { flex: 1; }
+}

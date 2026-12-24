@@ -1,0 +1,247 @@
+[
+  {
+    "img": "assets/img/research_1/serq.png",
+    "thumb": "assets/img/research_thumb/serq.webp",
+    "title": "SERQ Framework",
+    "caption": "Advanced Model Quantization",
+    "link": "research.html#algorithm",
+    "highlight": "Algorithm",
+    "topics": [
+      "Quantization"
+    ],
+    "group": "Full-Stack Optimization",
+    "name": "Low-bit LLM Quantization",
+    "venues": [
+      "ICLR'26"
+    ],
+    "summary": [
+      "Low-bit quantization of LLM weights and activations, with the remaining error recovered by a compact low-rank term.",
+      "Compression is tuned to the target hardware, balancing storage, computation, and accuracy."
+    ],
+    "refs": [
+      "Yeonsik Park, Hyeonseong Kim, Jiyun Han, and Seungkyu Choi, \"SERQ: Saliency-Aware Low-Rank Error Reconstruction for LLM Quantization,\" International Conference on Learning Representations (ICLR), 2026."
+    ]
+  },
+  {
+    "img": "assets/img/research_papers/meltkv.webp",
+    "title": "KV Cache Compression",
+    "caption": "Sub-4-bit KV Cache for Long-Context LLMs",
+    "link": "research.html#algorithm",
+    "highlight": "Algorithm",
+    "topics": [
+      "Quantization"
+    ],
+    "group": "Full-Stack Optimization",
+    "name": "KV Cache Compression for Long-Context LLMs",
+    "venues": [
+      "ICCAD'26"
+    ],
+    "summary": [
+      "In long-context LLM serving, the KV cache dominates GPU memory and latency. MeltKV compresses it below 4 bits, down to 1 bit, with vector quantization.",
+      "Variable-bit indices are packed into standard uint8 and uint16 words, so no bits are lost to padding.",
+      "At comparable perplexity, it uses 48.1% less memory and runs at 52.9% lower latency than prior vector-quantization methods."
+    ],
+    "refs": [
+      "Jiyun Han, Seongjoon Cho, and Seungkyu Choi, \"MeltKV: Memory-Aligned KV Cache Compression via Variable-Bit Packed Vector Quantization for Long-Context LLMs,\" IEEE/ACM International Conference on Computer-Aided Design (ICCAD), 2026."
+    ]
+  },
+  {
+    "img": "assets/img/research_papers/qvesa.webp",
+    "title": "Low-Precision Vector Search",
+    "caption": "Fast Retrieval for RAG",
+    "link": "research.html#algorithm",
+    "highlight": "Algorithm",
+    "topics": [
+      "Efficient AI Serving",
+      "ASIC",
+      "Memory-Centric"
+    ],
+    "group": "Full-Stack Optimization",
+    "name": "Low-Precision Vector Search for RAG",
+    "venues": [
+      "JSA'26",
+      "TC'26"
+    ],
+    "summary": [
+      "RAG depends on fast vector search, and graph-based search is limited by memory bandwidth. We search with 8-bit data and use higher precision only where accuracy needs it.",
+      "Q-VESA mixes 8- and 16-bit precision during graph traversal. BAGS splits each vector into upper and lower 8 bits, and re-ranks with both.",
+      "The dedicated accelerators run up to 58.3× (Q-VESA) and 63.4× (BAGS) faster than CPU baselines."
+    ],
+    "refs": [
+      "Seongjoon Cho, Junyoung Park, Minje Park, and Seungkyu Choi, \"BAGS: A Bit-Partitioned Quantization-Aware Architecture for Accelerating Graph-based Approximate Nearest Neighbor Search,\" Journal of Systems Architecture (JSA), 2026.",
+      "Seongjoon Cho, Junyoung Park, Donghyun Kang, Moohyeon Nam, Hongchan Roh, Moo-Kyoung Chung, Se-Hyun Yang, and Seungkyu Choi, \"Q-VESA: Accelerating Quantization-Aware Vector Search for Fast Retrieval in Prompt Engineering,\" IEEE Transactions on Computers, Mar. 2026."
+    ]
+  },
+  {
+    "img": "assets/img/research_1/ai_system_design.png",
+    "thumb": "assets/img/research_thumb/ai_system_design.webp",
+    "title": "AI System Design",
+    "caption": "Exploring Full-Stack AI Acceleration",
+    "link": "research.html#algorithm",
+    "highlight": "Algorithm",
+    "topics": [
+      "Quantization"
+    ],
+    "group": "Full-Stack Optimization",
+    "name": "Low-bit Training for On-device AI",
+    "venues": [
+      "ICCAD'21",
+      "DAC'19"
+    ],
+    "summary": [
+      "Low-bit AI Framework for on-device personalization & quantized MAC operating system design",
+      "A low-cost convergence monitoring system for computation skip in DNN training"
+    ],
+    "refs": [
+      "Seungkyu Choi, Jaekang Shin, Yeongjae Choi, and Lee-Sup Kim, \"An Optimized Design Technique of Low-bit Neural Network Training for Personalization on IoT Devices,\" ACM/IEEE Design Automation Conference (DAC), 2019.",
+      "Seungkyu Choi, Jaekang Shin, and Lee-Sup Kim, \"A Convergence Monitoring Method for DNN Training of On-device Task Adaptation,\" IEEE/ACM International Conference on Computer-Aided Design (ICCAD), 2021."
+    ]
+  },
+  {
+    "img": "assets/img/research_1/dataflow_accelerator.png",
+    "thumb": "assets/img/research_thumb/dataflow_accelerator.webp",
+    "title": "Dataflow Accelerator",
+    "caption": "System for ML Architectures",
+    "link": "research.html#circuits",
+    "highlight": "Circuits",
+    "topics": [
+      "ASIC",
+      "Microarchitecture"
+    ],
+    "group": "Full-Stack Optimization",
+    "name": "A Dataflow Architecture Design (AI Processor)",
+    "venues": [
+      "JSSC'20"
+    ],
+    "summary": [
+      "A scalable deep-learning accelerator supporting the training process is implemented for device personalization of deep convolutional neural networks (CNNs). It consists of three processor cores operating with distinct energy-efficient dataflow for different types of computation in CNN training. A disparate dataflow architecture is implemented for the weight gradient computation to enhance PE utilization while maximally reuse the input data."
+    ],
+    "refs": [
+      "Seungkyu Choi, Jaehyeong Sim, Myeonggu Kang, Yeongjae Choi, Hyeonuk Kim, and Lee-Sup Kim, \"An Energy-Efficient Deep Convolutional Neural Network Training Accelerator for In Situ Personalization on Smart Devices,\" IEEE Journal of Solid-State Circuits, Oct. 2020."
+    ]
+  },
+  {
+    "img": "assets/img/research_2/mixed_precision.png",
+    "thumb": "assets/img/research_thumb/mixed_precision.webp",
+    "title": "Mixed Precision Architecture",
+    "caption": "Efficient Hardware Designs",
+    "link": "research.html#circuits",
+    "highlight": "Circuits",
+    "topics": [
+      "ASIC",
+      "Microarchitecture"
+    ],
+    "group": "Domain-Specific Accelerator",
+    "name": "Mixed-precision Processing units",
+    "venues": [
+      "DAC'25",
+      "TC'22"
+    ],
+    "summary": [
+      "We design unified hardware architectures to eliminate computational and memory inefficiencies across the entire AI lifecycle. Our research centers on flexible, mixed-precision processing units capable of seamlessly supporting heterogeneous data types—from standard formats to advanced block-scaled representations for Large Language Models. By dynamically adapting numerical precision to workload demands, we develop scalable accelerators that maximize throughput and energy efficiency without compromising model accuracy."
+    ],
+    "refs": [
+      "Seungkyu Choi, Jaekang Shin, and Lee-Sup Kim, \"A Deep Neural Network Training Architecture with Inference-aware Heterogeneous Data-type,\" IEEE Transactions on Computers, May 2022.",
+      "Jongwoo Park, Hyeonsung Kim, Jiyun Han, and Seungkyu Choi, \"Precon: A Precision-Convertible Architecture for Accelerating Quantized Deep Learning Models across Various Domains Including LLMs,\" ACM/IEEE Design Automation Conference (DAC), 2025."
+    ]
+  },
+  {
+    "img": "assets/img/research_2/sparsity.png",
+    "thumb": "assets/img/research_thumb/sparsity.webp",
+    "title": "Sparsity-aware PE Architecture",
+    "caption": "Removing Redundant Multiplications and Repetitive Data",
+    "link": "research.html#circuits",
+    "highlight": "Circuits",
+    "topics": [
+      "ASIC",
+      "Microarchitecture"
+    ],
+    "group": "Domain-Specific Accelerator",
+    "name": "Sparsity-aware PE architecture",
+    "venues": [
+      "TC'22",
+      "DAC'20"
+    ],
+    "summary": [
+      "Multi-window dataflow architecture for selective weight update",
+      "Redundancy Censoring Unit (RCU)-based PE architecture"
+    ],
+    "refs": [
+      "Jaekang Shin, Seungkyu Choi, Yeongjae Choi, and Lee-Sup Kim, \"A Pragmatic Approach to On-device Incremental Learning System with Selective Weight Updates,\" ACM/IEEE Design Automation Conference (DAC), 2020.",
+      "Kangkyu Park, Seungkyu Choi, Yeongjae Choi, and Lee-Sup Kim, \"Rare Computing: Removing Redundant Multiplications from Sparse and Repetitive Data in Deep Neural Networks,\" IEEE Transactions on Computers, Apr. 2022."
+    ]
+  },
+  {
+    "img": "assets/img/research_papers/mersit.webp",
+    "title": "Number Formats for LLMs",
+    "caption": "Accurate Low-Precision LLM Inference",
+    "link": "research.html#architecture",
+    "highlight": "Architecture",
+    "topics": [
+      "Microarchitecture"
+    ],
+    "group": "Domain-Specific Accelerator",
+    "name": "Number Formats for Low-Precision AI",
+    "venues": [
+      "HPCA'27",
+      "ISLPED'26",
+      "DAC'24"
+    ],
+    "summary": [
+      "We design number formats whose values follow the distribution of the data, so accuracy holds at 8 bits and below.",
+      "Each format is designed together with its processing element, keeping decoding and multiplication hardware small.",
+      "This line of work runs from MERSIT (8-bit) to L²Mersit (sub-8-bit) and HF4 (low-precision LLM inference)."
+    ],
+    "refs": [
+      "Myeongjin Kim, Hyeonseong Kim, Jiyun Han, and Seungkyu Choi, \"HF4: A Hyperbolic Number Format for Accurate and Multiplier-Free Low-Precision LLM Inference,\" IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027.",
+      "Myeongjin Kim, Hyeonseong Kim, Ik Joon Chang, and Seungkyu Choi, \"L²Mersit: A Scaling-Free Sub-8-bit Data Format for On-Device Reliable Large Language Model Serving,\" IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED), 2026.",
+      "Nguyen-Dong Ho, Gyujun Jeong, Cheol-Min Kang, Seungkyu Choi, and Ik-Joon Chang, \"MERSIT: A Hardware-Efficient 8-bit Data Format with Enhanced Post-Training Quantization DNN Accuracy\" ACM/IEEE Design Automation Conference (DAC), 2024."
+    ]
+  },
+  {
+    "img": "assets/img/research_papers/loha.webp",
+    "title": "In-Storage Vector Search",
+    "caption": "Billion-Scale Retrieval on CPU and SSD",
+    "link": "research.html#architecture",
+    "highlight": "Architecture",
+    "topics": [
+      "Memory-Centric",
+      "Efficient AI Serving"
+    ],
+    "group": "Domain-Specific Accelerator",
+    "name": "Billion-Scale Vector Search with In-Storage Computing",
+    "venues": [
+      "DAC'26"
+    ],
+    "summary": [
+      "At billion scale, vectors no longer fit in memory and SSD I/O dominates latency. LOHA splits the work: the CPU traverses the graph, and an accelerator inside the SSD re-ranks the candidates.",
+      "Speculative re-ranking starts before the traversal ends, so the two stages overlap.",
+      "Throughput improves by up to 9.6× over CPU, 6.2× over GPU, and 4.0× over in-storage baselines."
+    ],
+    "refs": [
+      "Seongjoon Cho, Junyoung Park, Donghyun Kang, Moohyeon Nam, Hongchan Roh, Se-Hyun Yang, Moo-Kyoung Chung, and Seungkyu Choi, \"LOHA: A Latency-Optimized CPU-Storage Hybrid Architecture for Billion-Scale Graph-based Vector Similarity Search,\" ACM/IEEE Design Automation Conference (DAC), 2026."
+    ]
+  },
+  {
+    "img": "assets/img/research_1/algorithm_hardware_co_design.png",
+    "thumb": "assets/img/research_thumb/algorithm_hardware_co_design.webp",
+    "title": "Algorithm-Hardware Co-Design",
+    "caption": "Optimizing AI Models for Hardware",
+    "link": "research.html#architecture",
+    "highlight": "Architecture",
+    "topics": [
+      "Microarchitecture"
+    ],
+    "group": "Full-Stack Optimization",
+    "name": "Algorithm-Hardware Co-Design for Efficient DNN Processing",
+    "venues": [
+      "DAC'22"
+    ],
+    "summary": [
+      "The proposed algorithmic scheme for multi-task DNN reduces per-task weight and activation size by sharing those data between tasks. We design architecture and dataflow to minimize DRAM access by fully utilizing the benefits"
+    ],
+    "refs": [
+      "Jaekang Shin, Seungkyu Choi, Jongwoo Ra, and Lee-Sup Kim, \"Algorithm/Architecture Co-Design for Energy-Efficient Acceleration of Multi-Task DNN,\" ACM/IEEE Design Automation Conference (DAC), 2022."
+    ]
+  }
+]

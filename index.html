@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta name="robots" content="noindex" />
+  <meta charset="utf-8" />
+  <!-- 링크 공유 시 보여질 썸네일 이미지 -->
+  <meta property="og:image" content="https://acalabys.github.io/assets/img/logo4main.png" />
+  <meta property="og:title" content="Algorithm, Circuits, Architecture Lab" />
+  <meta property="og:description" content="Algorithm, Circuits, Architecture Lab" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- 다크/라이트 테마를 화면이 그려지기 전에 적용 (깜빡임 방지) -->
+  <script>try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
+  <meta name="google-site-verification" content="xqKGj-5J03wYE13-edH8opZo_2j4ZepzPOscGj74wvE" />
+  <title>ACA Lab</title>
+  <link rel="icon" type="image/png" href="assets/img/acalab-logo.png" />
+  <meta name="description" content="Algorithm, Circuits, Architecture Lab" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261223-7" />
+  <link rel="stylesheet" href="assets/css/refinement.css?v=20261223-7" />
+  <link rel="preload" href="assets/fonts/space-grotesk-400.ttf" as="font" type="font/ttf" crossorigin />
+  <script defer src="assets/js/hero-selection.js?v=20261221-4"></script>
+  <script defer src="assets/js/main.js?v=20261224-1"></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="홈">
+        <span class="brand-mark">
+          <img src="assets/img/acalab-logo-header.png" alt="ACA Lab logo" width="480" height="223">
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="주요 메뉴">
+        <a class="active" aria-current="page" href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="members.html">Members</a>
+        <a href="publications.html">Publications</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker" id="heroKicker">Research Lab</div>
+          <h1 id="heroTitle-custom" class="hero-title"><span class="hero-title-line"><img class="hero-initial" src="assets/img/hero-initial-a.png" alt="A" width="114" height="122">lgorithm,</span> <span class="hero-title-line"><img class="hero-initial" src="assets/img/hero-initial-c.png" alt="C" width="96" height="122">ircuits,</span> <span class="hero-title-line"><img class="hero-initial" src="assets/img/hero-initial-a.png" alt="A" width="114" height="122">rchitecture</span><span class="hero-title-lab">ACA Lab</span><span class="hero-title-univ">Yonsei University</span></h1>
+          <p class="lead" id="heroLead"></p>
+
+          <div class="hero-cta" id="heroCta"></div>
+          <!-- <ul class="chips" id="heroChips" aria-label="키워드"></ul>-->
+        </div>
+
+        <!--Carousel-->
+        <aside class="hero-card">
+          <div class="carousel" id="heroCarousel" aria-label="Highlights carousel">
+            <button class="carousel-btn prev" type="button" aria-label="Previous">&#10094;</button>
+        
+            <a class="carousel-stage" id="heroCarouselLink" href="gallery.html">
+              <img id="heroCarouselImg" alt="" />
+              <div class="carousel-overlay">
+                <div class="carousel-title" id="heroCarouselTitle"></div>
+                <div class="carousel-cap muted" id="heroCarouselCap"></div>
+              </div>
+            </a>
+        
+            <button class="carousel-btn next" type="button" aria-label="Next">&#10095;</button>
+          </div>
+        
+          <div class="carousel-dots" id="heroCarouselDots" aria-label="Carousel pagination"></div>
+        </aside>
+        
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>News</h2>
+          <a class="link" href="contact.html">Join us →</a>
+        </div>
+        <div class="card-list" id="newsList"></div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>Research Highlights</h2>
+        <div class="grid-3" id="highlightsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-title" id="footerLabName-custom">Algorithm, Circuits, Architecture (ACA) Lab</div>
+        <div class="muted small">© <span id="year"></span> <span id="footerOrg"></span></div>
+      </div>
+      <div class="footer-links" id="footerLinks"></div>
+    </div>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,77 @@
+{
+  "lab": {
+    "shortName": "ACA",
+    "name": "Algorithm, Circuits, Architecture",
+    "org": "Yonsei University / School of Electrical and Electronic Engineering",
+    "kicker": "SW-HW Co-Design for Next-Gen. Digital Systems",
+    "lead": "We build efficient digital systems — from AI algorithm to hardware accelerators and memory-centric computing platforms.",
+    "keywords": [ "AI Accelerator", "Software-Hardware Co-Design", "Hardware-Efficient AI Algroithm", "SoC and Processing-in-Memory"],
+    "heroBadge": "Now recruiting",
+    "heroNote": "Edit numbers/contents in JSON — pages update automatically."
+  },
+  "hero": {
+    "cta": [
+      { "label": "Explore Projects", "href": "research.html", "style": "primary" },
+      { "label": "View Publications", "href": "publications.html", "style": "ghost" }
+    ],
+    "stats": [
+      { "value": "2026", "label": "Since" },
+      { "value": "N+", "label": "Publications" },
+      { "value": "M+", "label": "Members" }
+    ],
+    "highlights": [
+      { "id": "algorithm", "title": "Algorithm", "desc": "Model quantization and serving strategies that make agentic AI, RAG, and physical AI efficient on real hardware.", "img": "assets/img/index/area-algorithm.webp?v=20261221g", "imgLight": "assets/img/index/area-algorithm-light.webp?v=20261221g", "branches": [{"name": "Quantization", "desc": "Low-bit compression for LLMs", "points": ["Low-bit LLM quantization with low-rank error reconstruction", "Sub-4-bit KV cache compression for long-context serving", "Low-bit training for on-device personalization"]}, {"name": "Efficient AI Serving", "desc": "Efficient hardware-software co-design strategies for agentic AI, RAG, physical AI, etc.", "points": ["Low-precision graph search with recall close to full precision", "Lightweight re-ranking that restores accuracy", "Billion-scale retrieval across CPU and storage"]}] },
+      { "id": "circuits", "title": "Circuits", "desc": "Silicon-proven AI processors, FPGA prototypes, and energy-efficient digital IC design.", "img": "assets/img/index/area-circuits.webp?v=20261221g", "imgLight": "assets/img/index/area-circuits-light.webp?v=20261221g", "branches": [{"name": "ASIC", "desc": "Silicon-proven AI processor chips", "points": ["RTL-to-silicon design of AI processors", "Energy-efficient datapath and memory design", "Chip fabrication and silicon measurement"]}, {"name": "FPGA", "desc": "Reconfigurable accelerator prototypes", "points": ["Rapid prototyping of new accelerator ideas", "FPGA-based evaluation of dataflow and PE designs", "Hardware-software system demos on FPGA SoCs"]}] },
+      { "id": "architecture", "title": "Architecture", "desc": "AI accelerators and memory-centric systems, from number formats to in-storage computing.", "img": "assets/img/index/area-architecture.webp?v=20261221g", "imgLight": "assets/img/index/area-architecture-light.webp?v=20261221g", "branches": [{"name": "Microarchitecture", "desc": "Domain-specific accelerator designs for various AI domains", "points": ["Number formats designed together with their hardware", "Mixed-precision and sparsity-aware processing elements", "Algorithm-hardware co-designed dataflow"]}, {"name": "Memory-Centric", "desc": "Computing close to where the data lives", "points": ["In-storage acceleration for billion-scale vector search", "Memory layouts built for low-precision data", "CPU-storage hybrid systems that cut I/O"]}] }
+    ]
+  },
+  "contact": {
+    "addressLines": ["Engineering Hall #3 - C628", "50 Yonsei-ro, Seodaemun-gu", "Seoul, South Korea"],
+    "email": "seungkc@yonsei.ac.kr",
+    "links": [
+      { "label": "GitHub", "href": "https://github.com/acalabys" },
+      { "label": "Google Scholar", "href": "https://scholar.google.com/citations?user=695LLAUAAAAJ&hl=ko" }
+    ]
+  },
+  "recruiting": {
+    "title": "Join Us",
+    "lead": "We are looking for students who want to make AI run fast and efficiently on real hardware, from algorithms down to silicon.",
+    "positions": [
+      "M.S., Ph.D., and integrated M.S.–Ph.D. students",
+      "Undergraduate research interns"
+    ],
+    "areas": [
+      {
+        "name": "Algorithm",
+        "desc": "Quantization and efficient AI serving for agentic AI, RAG, and physical AI"
+      },
+      {
+        "name": "Circuits",
+        "desc": "ASIC and FPGA design of AI processors, from RTL to silicon"
+      },
+      {
+        "name": "Architecture",
+        "desc": "Domain-specific accelerators and memory-centric systems"
+      }
+    ],
+    "apply": {
+      "text": "Email Prof. Seungkyu Choi with:",
+      "items": [
+        "CV",
+        "A brief statement of research interest",
+        "Transcript and portfolio (optional)"
+      ],
+      "button": "Email Prof. Choi",
+      "subject": "[ACA Lab] Application"
+    }
+  },
+  "footerLinks": [
+    { "label": "Contact", "href": "contact.html" },
+    { "label": "GitHub", "href": "https://github.com/acalabys" }
+  ]
+}
+
+
+
+
+

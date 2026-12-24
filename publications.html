@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta name="robots" content="noindex" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- 다크/라이트 테마를 화면이 그려지기 전에 적용 (깜빡임 방지) -->
+  <script>try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
+  <title>Publications | Algorithm, Circuits, Architecture Lab</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261223-7" />
+  <link rel="stylesheet" href="assets/css/refinement.css?v=20261223-7" />
+  <script defer src="assets/js/main.js?v=20261224-1"></script>
+</head>
+<body data-page="publications">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="홈">
+        <span class="brand-mark">
+          <img src="assets/img/acalab-logo-header.png" alt="ACA Lab logo" width="480" height="223">
+        </span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <nav id="nav-menu" class="nav-menu" aria-label="주요 메뉴">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="members.html">Members</a>
+        <a class="active" aria-current="page" href="publications.html">Publications</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container page">
+    <div class="page-head">
+      <h1>Publications</h1>
+      <p class="muted">
+    </div>
+
+    <div class="filters pub-filters">
+      <div class="seg" id="pubType" aria-label="Type filter">
+        <button class="seg-btn active" data-type="">All</button>
+        <button class="seg-btn" data-type="conference">Conference</button>
+        <button class="seg-btn" data-type="journal">Journal</button>
+        <button class="seg-btn" data-type="domestic">Domestic</button>
+      </div>
+
+      <input id="pubSearch" class="input" type="search" placeholder="Search: title/authors/venue/year/marks" aria-label="Search publications" />
+    </div>
+
+    <div id="pubContainer"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="muted small">© <span id="year"></span> <span id="footerOrg"></span></div>
+      <div class="footer-links" id="footerLinks"></div>
+    </div>
+  </footer>
+</body>
+</html>
+
+
+
