@@ -361,11 +361,11 @@ h3 { font-size: 1.2rem; }
 .mini-nav { opacity: 1; width: 36px; height: 36px; background: #0d284db8; }
 .gallery-item:focus-within { outline: 3px solid #568fee; outline-offset: 4px; }
 .gallery-thumb[tabindex] { cursor: zoom-in; }
-.lightbox-panel { border: 0; border-radius: 6px; max-height: calc(100dvh - 40px); overflow-y: auto; margin: 20px auto; }
+.lightbox-panel { border: 0; background: none; border-radius: 6px; max-height: calc(100dvh - 40px); overflow-y: auto; margin: 20px auto; }
 .lightbox-close { z-index: 2; border-radius: 4px; }
 .lightbox-title { font-weight: 600; }
 /* 창이 사진 크기에 딱 맞는다. 긴 제목이 창을 넓히지 않게 width: 0 + min-width: 100% */
-.lightbox-meta { padding-bottom: 18px; width: 0; min-width: 100%; }
+.lightbox-meta { background: var(--card); padding-bottom: 18px; width: 0; min-width: 100%; }
 .lightbox-photo { position: relative; min-width: 200px; min-height: 200px; }
 /* 사진 비율이 바뀌어도 화살표는 화면 양쪽 같은 자리에 둔다 */
 .lightbox-photo .mini-nav { position: fixed; }
