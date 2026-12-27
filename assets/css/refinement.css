@@ -354,12 +354,15 @@ h3 { font-size: 1.2rem; }
 .gallery-year { padding-bottom: 28px; }
 .gallery-year:first-child { margin-top: 0; }
 @media (max-width: 560px) { .gallery-year { padding-bottom: 20px; } }
-.gallery-item { border: 0; box-shadow: none; border-radius: 5px 5px 0 0; }
+.gallery-item { border: 0; box-shadow: none; border-radius: 0; background: transparent; }
 .gallery-item:hover { transform: none; }
-.gallery-cap { padding: 16px 0 0; }
+.gallery-media, .gallery-item > .gallery-thumb { border-radius: 6px; overflow: hidden; }
+.gallery-cap { padding: 12px 0 0; background: transparent; }
 .gallery-title { font-weight: 500; font-size: 1.0625rem; }
 .gallery-sub { font-size: .8125rem; color: var(--muted); }
-.mini-nav { opacity: 1; width: 36px; height: 36px; background: #0d284db8; }
+.mini-nav { opacity: .35; width: 36px; height: 36px; background: #0d284da8; transition: opacity .18s ease, background .18s ease; }
+.gallery-mini-slider:hover .mini-nav { opacity: .55; }
+.mini-nav:hover, .mini-nav:focus-visible { opacity: 1; background: #0d284de6; }
 .gallery-item:focus-within { outline: 3px solid #568fee; outline-offset: 4px; }
 .gallery-thumb[tabindex] { cursor: zoom-in; }
 /* 고정 높이 스테이지 아래에 하단 바를 12px 간격으로 고정 — 사진 비율이 바뀌어도 바 위치는 완전히 고정되고 사진과 멀어지지 않음 */
