@@ -352,10 +352,16 @@ h3 { font-size: 1.2rem; }
 .clean-list { line-height: 1.85; }
 .ref-paper { font-size: .875rem; }
 .gallery-grid { gap: 32px 28px; }
-/* Gallery: 연도별 섹션 (Publications와 같은 박스) */
-.gallery-year { padding-bottom: 28px; }
-.gallery-year:first-child { margin-top: 0; }
-@media (max-width: 560px) { .gallery-year { padding-bottom: 20px; } }
+/* Gallery: 연도별 배경 박스 없이 깔끔한 수평 구분선으로 정리 */
+.pub-year.gallery-year { padding: 0 0 36px; background: transparent; border: 0; border-radius: 0; margin-top: 0; }
+.pub-year.gallery-year:first-child { margin-top: 6px; }
+.pub-year.gallery-year + .gallery-year { border-top: 1px solid var(--line); padding-top: 32px; }
+.gallery-year .pub-year-head { margin-bottom: 18px; }
+.gallery-year .pub-year-head h2 { margin: 0; font-size: 1.5rem; font-weight: 700; color: var(--blue-dark); }
+@media (max-width: 560px) {
+  .pub-year.gallery-year { padding: 0 0 24px; }
+  .pub-year.gallery-year + .gallery-year { padding-top: 24px; }
+}
 .gallery-item { border: 0; box-shadow: none; border-radius: 0; background: transparent; }
 .gallery-item:hover { transform: none; }
 .gallery-media, .gallery-item > .gallery-thumb { border-radius: 6px; overflow: hidden; }
@@ -703,3 +709,5 @@ a.member-card-value:hover { color: var(--blue); }
 [data-theme="dark"] .lightbox-nav-btn:hover { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
 [data-theme="dark"] .seg-btn:hover { color: #ffffff; background: #ffffff12; }
 [data-theme="dark"] .seg-btn.active, [data-theme="dark"] .seg-btn.active:hover { background: #3162C4; border-color: #3162C4; color: #ffffff; font-weight: 700; }
+[data-theme="dark"] .pub-year.gallery-year { background: transparent; border-color: transparent; }
+[data-theme="dark"] .pub-year.gallery-year + .gallery-year { border-top-color: var(--line); }
