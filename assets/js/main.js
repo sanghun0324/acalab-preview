@@ -353,7 +353,6 @@ function renderResearchPage(research, site) {
         <div class="rt-head">
           <h2>${safeText(c.title)}</h2>
           <p>${safeText(c.desc || "")}</p>
-          <span class="rt-hint" aria-hidden="true">Hover to explore</span>
         </div>
         <ul class="rt-branches"></ul>
       </div>`;
