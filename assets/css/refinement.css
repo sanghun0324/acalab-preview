@@ -174,7 +174,7 @@ h3 { font-size: 1.2rem; }
 /* ===== Research 페이지: 분류 그림(세로) + 마우스를 올리면 뻗는 가지 + 가지 클릭 → 팝업 (깔끔한 브랜드 톤) ===== */
 .research-sections { gap: 0; }
 .rs-cats { display: flex; flex-direction: column; gap: 24px; margin-top: 40px; }
-.rt-row { --cy: #559CF4; --cy2: #7EC1FF; display: grid; grid-template-columns: 300px minmax(0, 1fr); align-items: stretch; overflow: hidden; border: 1px solid #26395a; border-radius: 10px; background: #111e33; color: #fff; transition: box-shadow .25s ease, border-color .25s ease; }
+.rt-row { --cy: #559CF4; --cy2: #7EC1FF; display: grid; grid-template-columns: 300px minmax(0, 1fr); align-items: stretch; overflow: hidden; border: 1px solid #26395a; border-radius: 10px; background: transparent; color: #fff; transition: box-shadow .25s ease, border-color .25s ease; }
 .rt-row:hover, .rt-row:has(:focus-visible) { border-color: #4f8ef7; box-shadow: 0 12px 32px #03102840; }
 .rt-visual { position: relative; align-self: center; padding: 18px 0 18px 18px; }
 .rt-visual img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 8px; border: 1px solid #26395a; transition: filter .25s ease; }
@@ -191,8 +191,8 @@ h3 { font-size: 1.2rem; }
 .rt-branch:first-child::after { top: 50%; }
 .rt-branch:last-child::after { bottom: 50%; }
 .rt-branch:only-child::after { display: none; }
-.rt-node { display: flex; align-items: center; gap: 16px; width: min(100%, 700px); padding: 12px 18px; border: 1px solid #2e4873; border-radius: 8px; background: #162640; color: #fff; font: inherit; text-align: left; text-decoration: none; cursor: pointer; transition: opacity .28s ease calc(.3s + var(--i) * .07s), transform .28s ease calc(.3s + var(--i) * .07s), border-color .18s ease, background .18s ease, box-shadow .18s ease; }
-.rt-node:hover, .rt-node:focus-visible { border-color: var(--cy2); background: #1c3154; box-shadow: 0 4px 16px #06132944; outline: none; }
+.rt-node { display: flex; align-items: center; gap: 16px; width: min(100%, 700px); padding: 12px 18px; border: 1px solid #2e4873; border-radius: 8px; background: transparent; color: #fff; font: inherit; text-align: left; text-decoration: none; cursor: pointer; transition: opacity .28s ease calc(.3s + var(--i) * .07s), transform .28s ease calc(.3s + var(--i) * .07s), border-color .18s ease, background .18s ease, box-shadow .18s ease; }
+.rt-node:hover, .rt-node:focus-visible { border-color: var(--cy2); background: transparent; box-shadow: 0 4px 16px #06132944; outline: none; }
 .rt-node-name { flex-shrink: 0; min-width: 155px; font-family: "Space Grotesk", var(--font); font-size: 1.0625rem; font-weight: 600; letter-spacing: -.01em; line-height: 1.3; color: var(--cy2); }
 .rt-node-sub { flex: 1; min-width: 0; font-size: .875rem; line-height: 1.45; color: #9fb6d6; }
 .rt-arrow { flex-shrink: 0; color: var(--cy2); font-size: 1.05rem; transition: transform .18s ease; }
@@ -219,14 +219,14 @@ h3 { font-size: 1.2rem; }
 :root:not([data-theme="dark"]) .theme-img-dark { display: none !important; }
 .overview-media--key-direction img { border-radius: 6px; }
 /* 라이트 모드: 모눈종이/과한 그라데이션 제거, 깨끗한 흰 바탕 + ACA 브랜드 블루 가지선 */
-:root:not([data-theme="dark"]) .rt-row { --cy: #3162C4; --cy2: #3162C4; border-color: #d4dfed; color: #122661; background: #ffffff; }
+:root:not([data-theme="dark"]) .rt-row { --cy: #3162C4; --cy2: #3162C4; border-color: #d4dfed; color: #122661; background: transparent; }
 :root:not([data-theme="dark"]) .rt-row:hover, :root:not([data-theme="dark"]) .rt-row:has(:focus-visible) { border-color: #9cb8df; box-shadow: 0 10px 28px #12266112; }
 :root:not([data-theme="dark"]) .rt-visual img { border-color: #dde6f2; box-shadow: none; }
 :root:not([data-theme="dark"]) .rt-head h2 { color: #122661; }
 :root:not([data-theme="dark"]) .rt-head p, :root:not([data-theme="dark"]) .rt-node-sub { color: #52637c; }
 :root:not([data-theme="dark"]) .rt-branches::before { background: linear-gradient(90deg, transparent, var(--cy)); }
-:root:not([data-theme="dark"]) .rt-node { border-color: #cddbef; background: #f8fbff; color: #122661; }
-:root:not([data-theme="dark"]) .rt-node:hover, :root:not([data-theme="dark"]) .rt-node:focus-visible { border-color: #3162C4; background: #ffffff; box-shadow: 0 6px 18px #12266114; }
+:root:not([data-theme="dark"]) .rt-node { border-color: #cddbef; background: transparent; color: #122661; }
+:root:not([data-theme="dark"]) .rt-node:hover, :root:not([data-theme="dark"]) .rt-node:focus-visible { border-color: #3162C4; background: transparent; box-shadow: 0 6px 18px #12266114; }
 :root:not([data-theme="dark"]) .rt-node-name { color: #122661; }
 /* 팝업의 연구 주제(topic) 장 */
 .rh-lead { margin: 0 0 6px; font-size: 1.0625rem; font-weight: 500; line-height: 1.55; color: var(--text, #0d2c5a); }
