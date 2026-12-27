@@ -258,10 +258,10 @@ h3 { font-size: 1.2rem; }
 [data-theme="dark"] .rh-sub { color: #9fc0ea; }
 
 /* Interior pages share the same typographic and spacing system. */
-.page { padding-top: 52px; padding-bottom: 72px; }
-.page-head { padding-bottom: 24px; margin-bottom: 32px; border-bottom: 2px solid #c6d3e5; }
-.page-head h1 { margin: 0 0 10px; }
-.page-head p { margin: 0; }
+.page { padding-top: 26px; padding-bottom: 64px; }
+.page-head { padding-bottom: 14px; margin-bottom: 24px; border-bottom: 2px solid #c6d3e5; }
+.page-head h1 { margin: 0; }
+.page-head p { margin: 8px 0 0; }
 .card, .pub, .member, .glass { box-shadow: none; border-color: var(--line); }
 .card { padding: 28px; }
 .filters { gap: 12px; margin: 0 0 32px; }
@@ -381,8 +381,6 @@ h3 { font-size: 1.2rem; }
 .lightbox-panel.is-portrait .lightbox-photo img { height: 100%; width: auto; max-width: none; max-height: none; display: block; cursor: zoom-in; transform-origin: 0 0; }
 .lightbox-panel .lightbox-photo img.zoomed { cursor: grab; touch-action: none; }
 .lightbox-panel .lightbox-photo img.zoomed:active { cursor: grabbing; }
-.lightbox-zoom-btn.active { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
-.lightbox-zoom-btn.active .zoom-plus { display: none; }
 @media (max-width: 560px) {
   .lightbox-meta { padding: 12px 14px 14px; gap: 12px; }
   .lightbox-nav-btn { width: 34px; height: 34px; font-size: .9375rem; }
@@ -413,7 +411,7 @@ h3 { font-size: 1.2rem; }
   .carousel-stage img { height: 300px; }
   .section { padding: 44px 0; }
   .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-  .page { padding-top: 36px; padding-bottom: 48px; }
+  .page { padding-top: 20px; padding-bottom: 44px; }
   .footer-grid { align-items: flex-start; flex-direction: column; gap: 18px; }
 }
 @media (max-width: 560px) {
@@ -691,4 +689,3 @@ a.member-card-value:hover { color: var(--blue); }
   [data-theme="dark"] .nav-menu { background: #09254b; border-color: #ffffff1c; box-shadow: 0 16px 36px #061b3740; }
 }
 [data-theme="dark"] .lightbox-nav-btn:hover { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
-[data-theme="dark"] .lightbox-zoom-btn.active { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
