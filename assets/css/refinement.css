@@ -84,12 +84,11 @@ h3 { font-size: 1.2rem; }
 .carousel-overlay { padding: 35px 20px 18px; background: linear-gradient(transparent, #081a35df); backdrop-filter: none; }
 .carousel-title { font-size: .9375rem; font-weight: 600; letter-spacing: 0; }
 .carousel-cap { font-size: .8125rem; color: #e0e8f4; line-height: 1.5; }
-.carousel-btn { width: 36px; height: 36px; font-size: .875rem; background: #0d284db8; opacity: .4; transition: opacity .2s ease, background .2s ease; }
-.carousel:hover .carousel-btn { opacity: .75; }
-.carousel-btn:hover, .carousel-btn:focus-visible { opacity: 1; background: #0d284de6; }
-.carousel-btn.prev { left: 10px; }
-.carousel-btn.next { right: 10px; }
-.carousel-dots { gap: 4px; padding-top: 13px; }
+.carousel-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; }
+.carousel-dots { gap: 4px; padding-top: 0; justify-content: flex-start; }
+.carousel-nav { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.carousel-controls .carousel-btn { position: static; top: auto; left: auto; right: auto; transform: none; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 1px solid #ffffff38; border-radius: 50%; background: transparent; color: #ffffff; font-size: .8125rem; opacity: .75; cursor: pointer; transition: opacity .16s ease, background .16s ease, border-color .16s ease; }
+.carousel-controls .carousel-btn:hover, .carousel-controls .carousel-btn:focus-visible { opacity: 1; background: #ffffff1a; border-color: #ffffff80; outline: none; }
 .dot { width: 28px; height: 28px; border-radius: 0; background: transparent; display: grid; place-items: center; padding: 0; }
 .dot::before { content: ""; height: 3px; width: 15px; background: #ffffff45; transition: background .18s; }
 .dot.active { background: transparent; }

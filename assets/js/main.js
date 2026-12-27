@@ -1630,8 +1630,9 @@ function initHeroCarousel(items) {
   const cap = document.getElementById("heroCarouselCap");
   const link = document.getElementById("heroCarouselLink");
   const dots = document.getElementById("heroCarouselDots");
-  const btnPrev = root.querySelector(".carousel-btn.prev");
-  const btnNext = root.querySelector(".carousel-btn.next");
+  const scope = root.closest(".hero-card") || root;
+  const btnPrev = scope.querySelector(".carousel-btn.prev");
+  const btnNext = scope.querySelector(".carousel-btn.next");
 
   if (!Array.isArray(items) || items.length === 0) return;
 

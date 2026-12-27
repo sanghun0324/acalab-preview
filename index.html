@@ -18,10 +18,10 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/css/style.css?v=20261227-26" />
-  <link rel="stylesheet" href="assets/css/refinement.css?v=20261227-44" />
+  <link rel="stylesheet" href="assets/css/refinement.css?v=20261227-45" />
   <link rel="preload" href="assets/fonts/space-grotesk-400.ttf" as="font" type="font/ttf" crossorigin />
   <script defer src="assets/js/hero-selection.js?v=20261221-4"></script>
-  <script defer src="assets/js/main.js?v=20261227-26"></script>
+  <script defer src="assets/js/main.js?v=20261227-27"></script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -62,8 +62,6 @@
         <!--Carousel-->
         <aside class="hero-card">
           <div class="carousel" id="heroCarousel" aria-label="Highlights carousel">
-            <button class="carousel-btn prev" type="button" aria-label="Previous">&#10094;</button>
-        
             <a class="carousel-stage" id="heroCarouselLink" href="gallery.html">
               <img id="heroCarouselImg" alt="" />
               <div class="carousel-overlay">
@@ -71,11 +69,15 @@
                 <div class="carousel-cap muted" id="heroCarouselCap"></div>
               </div>
             </a>
-        
-            <button class="carousel-btn next" type="button" aria-label="Next">&#10095;</button>
           </div>
         
-          <div class="carousel-dots" id="heroCarouselDots" aria-label="Carousel pagination"></div>
+          <div class="carousel-controls">
+            <div class="carousel-dots" id="heroCarouselDots" aria-label="Carousel pagination"></div>
+            <div class="carousel-nav">
+              <button class="carousel-btn prev" type="button" aria-label="Previous">&#10094;</button>
+              <button class="carousel-btn next" type="button" aria-label="Next">&#10095;</button>
+            </div>
+          </div>
         </aside>
         
       </div>
