@@ -268,9 +268,11 @@ h3 { font-size: 1.2rem; }
 .filters { gap: 12px; margin: 0 0 32px; }
 .input, .select { font-size: .875rem; border-radius: 5px; min-height: 46px; }
 .input { min-width: 0; }
-.seg { border-radius: 5px; padding: 4px; gap: 2px; background: var(--bg-soft); border-color: transparent; max-width: 100%; }
-.seg-btn { border: 1px solid transparent; border-radius: 3px; font-size: .875rem; font-weight: 500; padding: 8px 14px; }
-.seg-btn.active { background: white; border-color: var(--line); color: var(--blue-dark); }
+.seg { border-radius: 0; padding: 0; gap: 8px; background: transparent; border: 0; max-width: 100%; }
+.seg-btn { border: 1px solid transparent; border-radius: 6px; font-size: .9375rem; font-weight: 500; padding: 8px 16px; background: transparent; color: var(--muted); transition: background .15s ease, color .15s ease; }
+.seg-btn:hover { color: #122661; background: #eef4fc; }
+.seg-btn.active { background: #122661; border-color: #122661; color: #ffffff; font-weight: 700; }
+.seg-btn.active:hover { background: #122661; color: #ffffff; }
 .pub-year { margin-top: 40px; }
 .pub-year-head { padding: 0; margin-bottom: 12px; }
 .pub-year-head h2 { font-size: 1.5rem; font-weight: 500; color: var(--blue-dark); }
@@ -618,7 +620,6 @@ a.member-card-value:hover { color: var(--blue); }
 }
 [data-theme="dark"] .skip-link,
 [data-theme="dark"] .member,
-[data-theme="dark"] .seg-btn.active,
 [data-theme="dark"] .input,
 [data-theme="dark"] .select { background: var(--card); }
 [data-theme="dark"] .pub-list { background: transparent; }
@@ -700,3 +701,5 @@ a.member-card-value:hover { color: var(--blue); }
   [data-theme="dark"] .nav-menu { background: #09254b; border-color: #ffffff1c; box-shadow: 0 16px 36px #061b3740; }
 }
 [data-theme="dark"] .lightbox-nav-btn:hover { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
+[data-theme="dark"] .seg-btn:hover { color: #ffffff; background: #ffffff12; }
+[data-theme="dark"] .seg-btn.active, [data-theme="dark"] .seg-btn.active:hover { background: #3162C4; border-color: #3162C4; color: #ffffff; font-weight: 700; }
