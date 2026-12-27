@@ -50,7 +50,7 @@ h3 { font-size: 1.2rem; }
 .skip-link:focus { top: 12px; }
 
 /* A quiet masthead, with a precise underline instead of navigation pills. */
-.header { background: #ffffff; border-bottom: 2px solid #cbd7e6; }
+.header { background: #ffffff; border-bottom: 1px solid var(--line); }
 .nav { min-height: 88px; gap: 24px; }
 .brand { gap: 16px; min-width: 0; }
 .brand:hover { text-decoration: none; }
@@ -686,7 +686,7 @@ a.member-card-value:hover { color: var(--blue); }
 .member-email-link span { white-space: nowrap; }
 
 /* Dark mode header (reverts header to deep navy #09254b with matching dark-header logo) */
-[data-theme="dark"] .header { background: #09254b; border-bottom-color: #ffffff24; }
+[data-theme="dark"] .header { background: #09254b; border-bottom-color: #ffffff14; }
 [data-theme="dark"] .nav-menu a { color: #d5e2f5; }
 [data-theme="dark"] .nav-menu a.active, [data-theme="dark"] .nav-menu a:hover { color: #ffffff; border-bottom-color: #a7cbff; }
 [data-theme="dark"] .nav-toggle { color: #ffffff; border-color: #ffffff38; background: transparent; }
