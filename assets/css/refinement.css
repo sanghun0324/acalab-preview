@@ -269,7 +269,7 @@ h3 { font-size: 1.2rem; }
 .input, .select { font-size: .875rem; border-radius: 5px; min-height: 46px; }
 .input { min-width: 0; }
 .pub-filters { justify-content: space-between; }
-.pub-filters .input { margin-left: auto; width: 320px; max-width: 100%; }
+.pub-filters .input { margin-left: auto; width: 240px; max-width: 100%; min-height: 34px; padding: 5px 11px; font-size: .8125rem; }
 .seg { border-radius: 0; padding: 0; gap: 24px; background: transparent; border: 0; max-width: 100%; }
 .seg-btn { border: 0; border-bottom: 2px solid transparent; border-radius: 0; font-size: 1rem; font-weight: 500; line-height: 1.25; padding: 4px 0 5px; background: transparent; color: var(--muted); transition: color .15s ease, border-color .15s ease; }
 .seg-btn:hover { color: #122661; background: transparent; border: 0; border-bottom: 2px solid #b7c9e2; }
@@ -460,7 +460,7 @@ h3 { font-size: 1.2rem; }
   .member-pi .avatar-img, .member-pi .avatar { width: 150px; height: 200px; }
   .member { gap: 16px; }
   .member-student .avatar-img, .member-student .avatar { width: 112px; height: 150px; }
-  .pub-filters .input { flex: 1 1 100%; width: 100%; margin-left: 0; }
+  .pub-filters .input { flex: 1 1 100%; width: 100%; margin-left: 0; min-height: 38px; }
   .seg { gap: 18px; }
   .pub-where-row .pub-links { margin-left: 0; }
   .research-card > .section-head { flex-direction: column; gap: 12px; }
