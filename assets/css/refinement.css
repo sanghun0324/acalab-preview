@@ -54,7 +54,7 @@ h3 { font-size: 1.2rem; }
 .nav { min-height: 88px; gap: 24px; }
 .brand { gap: 16px; min-width: 0; }
 .brand:hover { text-decoration: none; }
-.brand-mark { width: 108px; height: 50px; border-radius: 0; flex-shrink: 0; }
+.brand-mark { width: 150px; height: 70px; border-radius: 0; flex-shrink: 0; }
 .brand-name { font-size: .875rem; font-weight: 500; letter-spacing: .015em; line-height: 1.5; max-width: 210px; }
 /* "Algorithm, Circuits, Architecture" 워드마크 이미지 (assets/img/aca-wordmark.png) */
 .nav-menu { gap: 64px; }
@@ -391,6 +391,7 @@ h3 { font-size: 1.2rem; }
 @media (max-width: 860px) {
   .container { padding-inline: 24px; }
   .nav { min-height: 76px; }
+  .brand-mark { width: 128px; height: 60px; }
   .brand-name { max-width: 190px; }
   .nav-menu { top: 76px; right: 24px; width: min(280px, calc(100vw - 48px)); padding: 12px 20px; border-radius: 5px; gap: 0; align-items: stretch; background: #09254b; box-shadow: 0 16px 36px #061b3740; }
   .nav-menu a { display: block; padding: 12px 0; }
@@ -407,7 +408,7 @@ h3 { font-size: 1.2rem; }
 @media (max-width: 560px) {
   .container { padding-inline: 20px; }
   .brand { gap: 10px; }
-  .brand-mark { width: 86px; height: 40px; }
+  .brand-mark { width: 112px; height: 52px; }
   .brand-name { max-width: 160px; font-size: .75rem; }
   .nav { gap: 10px; }
   .nav-toggle { padding: 8px 11px; }
