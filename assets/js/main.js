@@ -680,10 +680,11 @@ function renderPublications(itemsRaw) {
     const q = (state.q || "").trim().toLowerCase();
 
     const filtered = items.filter(p => {
-      // All: 전부 / Conference·Journal: 국제 논문 / Domestic: 국내 논문(종류 무관)
+      // All: 국제 논문 전체 / Conference·Journal: 국제 논문 / Domestic: 국내 논문(종류 무관)
       const isDomestic = p.region === "domestic";
-      const matchType = !state.type
-        || (state.type === "domestic" ? isDomestic : (!isDomestic && p.type === state.type));
+      const matchType = state.type === "domestic"
+        ? isDomestic
+        : (!isDomestic && (!state.type || p.type === state.type));
 
       const hay = [
         p.title, p.authors, p.venueDisplay, p.venue, p.detail,
