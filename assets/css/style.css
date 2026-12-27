@@ -251,7 +251,6 @@ h3{margin:0 0 8px; font-size:18px}
   border-radius:999px;
   background:var(--blue-soft);
   color:var(--blue-dark);
-  border:1px solid #c7dcff;
 }
 
 .stats{display:grid; gap:12px; margin-top:12px}
@@ -380,7 +379,6 @@ h3{margin:0 0 8px; font-size:18px}
 .seg-btn.active{
   background: var(--blue-soft);
   color: var(--blue-dark);
-  border:1px solid #c7dcff;
 }
 
 .pub-year{
