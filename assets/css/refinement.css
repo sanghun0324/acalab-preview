@@ -479,11 +479,11 @@ h3 { font-size: 1.2rem; }
   margin: 0 0 25px;
   max-width: none;
 }
-.hero-title-line { display: block; }
-.hero-title-line:nth-child(2) { color: #d5e4f8; }
-.hero-title-line:nth-child(3) { color: #b9d6ff; }
-/* 헤더 워드마크와 같은 그라데이션 스텐실 이니셜 (대문자 높이의 약 1.4배, 기준선 맞춤) */
-.hero-initial { display: inline-block; height: 1.03em; width: auto; vertical-align: -0.025em; margin-right: .02em; }
+.hero-title-line { display: block; color: #ffffff; }
+.hero-title-line:nth-child(2) { color: #eef4fe; }
+.hero-title-line:nth-child(3) { color: #e2edfc; }
+/* Space Grotesk 첫 글자(A·C·A) 강조 — 로고 하늘색(#7EC1FF) 볼드 */
+.hero-initial-letter { font-weight: 700; color: #7EC1FF; }
 .hero-title-lab {
   display: block;
   margin-top: 17px;
