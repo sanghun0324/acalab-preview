@@ -1210,7 +1210,6 @@ function renderGallery(items) {
   const lbTags = document.getElementById("lightboxTags");
   const lbPanel = lb?.querySelector(".lightbox-panel");
   const lbCount = document.getElementById("lightboxCount");
-  const btnZoom = document.getElementById("lbZoom");
   const btnPrev = document.getElementById("lbPrev");
   const btnNext = document.getElementById("lbNext");
   const syncOrientation = () => {
@@ -1246,7 +1245,6 @@ function renderGallery(items) {
     view.y = clamp(y, lbImg.offsetHeight * (1 - view.s), 0);
     lbImg.style.transform = view.s > 1 ? `translate(${view.x}px, ${view.y}px) scale(${view.s})` : "";
     lbImg.classList.toggle("zoomed", view.s > 1);
-    btnZoom?.classList.toggle("active", view.s > 1);
   };
   // (cx, cy) 아래에 있는 부분이 제자리에 있도록 확대한다. 위치가 없으면 사진 가운데 기준
   const zoomTo = (s, cx, cy) => {
@@ -1312,10 +1310,6 @@ function renderGallery(items) {
     if (e.key === "Escape") closeLB();
     if (e.key === "ArrowLeft") go(-1);
     if (e.key === "ArrowRight") go(1);
-  });
-  btnZoom?.addEventListener("click", () => {
-    if (view.s > 1) setView(1, 0, 0);
-    else zoomTo(2);
   });
   btnPrev?.addEventListener("click", () => go(-1));
   btnNext?.addEventListener("click", () => go(1));
