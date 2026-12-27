@@ -182,8 +182,6 @@ h3 { font-size: 1.2rem; }
 .rt-head { padding-left: 34px; margin-bottom: 14px; }
 .rt-head h2 { margin: 0 0 6px; font-family: "Space Grotesk", var(--font); font-size: clamp(1.5rem, 2.4vw, 1.875rem); font-weight: 600; color: #fff; }
 .rt-head p { margin: 0; max-width: 46ch; font-size: .9375rem; line-height: 1.6; color: #9fb6d6; }
-.rt-hint { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font-size: .75rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--cy2); transition: opacity .25s ease; }
-.rt-hint::before { content: ""; width: 18px; height: 2px; background: var(--cy2); }
 /* 가지: 뿌리(왼쪽) → 줄기(세로) → 가지(가로) → 노드 */
 .rt-branches { position: relative; list-style: none; margin: 4px 0 0; padding: 0 0 0 68px; }
 .rt-branches::before { content: ""; position: absolute; left: 0; top: 50%; width: 34px; height: 2px; margin-top: -1px; background: linear-gradient(90deg, transparent, var(--cy)); transform-origin: left; transition: transform .25s ease; }
@@ -199,14 +197,6 @@ h3 { font-size: 1.2rem; }
 .rt-node-sub { flex: 1; min-width: 0; font-size: .875rem; line-height: 1.45; color: #9fb6d6; }
 .rt-arrow { flex-shrink: 0; color: var(--cy2); font-size: 1.05rem; transition: transform .18s ease; }
 .rt-node:hover .rt-arrow, .rt-node:focus-visible .rt-arrow { transform: translateX(4px); }
-@media (hover: hover) and (min-width: 861px) {
-  .rt-row:not(:hover):not(:has(:focus-visible)) .rt-branches::before { transform: scaleX(0); transition-delay: 0s; }
-  .rt-row:not(:hover):not(:has(:focus-visible)) .rt-branch::before { transform: scaleX(0); transition-delay: 0s; }
-  .rt-row:not(:hover):not(:has(:focus-visible)) .rt-branch::after { transform: scaleY(0); transition-delay: 0s; }
-  .rt-row:not(:hover):not(:has(:focus-visible)) .rt-node { opacity: 0; transform: translateX(-14px); transition-delay: 0s; }
-  .rt-row:hover .rt-hint, .rt-row:has(:focus-visible) .rt-hint { opacity: 0; }
-}
-@media (hover: none), (max-width: 860px) { .rt-hint { display: none; } }
 @media (prefers-reduced-motion: reduce) { .rt-row *, .rt-row *::before, .rt-row *::after { transition: none !important; } }
 @media (max-width: 860px) {
   .rt-row { grid-template-columns: minmax(0, 1fr); }
