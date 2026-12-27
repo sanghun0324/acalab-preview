@@ -3,7 +3,7 @@
     {
       "name": "Seungkyu Choi",
       "role": "Assistant Professor",
-      "bio": "Research interests:\n\tVLSI implementation of high-performance and energy-efficient hardware accelerators\n\tOn-device reconfigurable architecture for deep neural networks\n\tAlgorithm/hardware co-design for next-generation intelligent systems",
+      "bio": "Research interests:\n\tEnergy-efficient VLSI hardware accelerators\n\tOn-device reconfigurable DNN architectures\n\tAlgorithm/hardware co-design for intelligent systems",
       "email": "seungkc@yonsei.ac.kr",
       "photo": "assets/img/members/mine.jpg",
       "links": [
