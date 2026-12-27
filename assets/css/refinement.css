@@ -382,10 +382,10 @@ h3 { font-size: 1.2rem; }
   .lightbox-meta { padding: 11px 14px; gap: 12px; }
   .lightbox-nav-btn { width: 34px; height: 34px; font-size: .9375rem; }
 }
-.footer { background: #f4f7fc; padding: 36px 0; }
-.footer-grid { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.footer-title { font-weight: 500; font-size: .9375rem; margin-bottom: 5px; }
-.footer .small { font-size: .8125rem; }
+.footer { background: #f4f7fc; padding: 14px 0; }
+.footer-grid { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.footer-title { font-weight: 500; font-size: .875rem; line-height: 1.35; margin-bottom: 2px; }
+.footer .small { font-size: .8125rem; line-height: 1.35; }
 .footer-links { gap: 22px; font-size: .875rem; }
 
 @media (max-width: 1050px) {
@@ -409,7 +409,7 @@ h3 { font-size: 1.2rem; }
   .section { padding: 44px 0; }
   .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .page { padding-top: 20px; padding-bottom: 44px; }
-  .footer-grid { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .footer-grid { align-items: flex-start; flex-direction: column; gap: 8px; }
 }
 @media (max-width: 560px) {
   .container { padding-inline: 20px; }
