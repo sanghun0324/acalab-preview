@@ -363,8 +363,6 @@ function renderResearchPage(research, site) {
       const link = el("a", "rt-node");
       const qs = new URLSearchParams({ cat: c.id || "", topic: b.name || "" });
       link.href = `research-detail.html?${qs.toString()}`;
-      link.target = "_blank";
-      link.rel = "noopener";
       link.innerHTML = `
         <span class="rt-node-name">${safeText(b.name)}</span>
         <span class="rt-node-sub">${safeText(b.desc || "")}</span>
