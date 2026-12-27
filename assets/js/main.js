@@ -342,38 +342,41 @@ function renderResearchPage(research, site) {
     .filter((c) => c.items.length || (c.branches || []).length);
 
   wrap.innerHTML = "";
-  cats.forEach((c) => {
+  cats.forEach((c, ci) => {
     const row = el("section", "rt-row");
     row.id = c.id || "";
+    const num = String(ci + 1).padStart(2, "0");
     row.innerHTML = `
-      <div class="rt-visual">${c.imgLight
-        ? `<img class="theme-img-light" src="${safeText(c.imgLight)}" alt="${safeText(c.title)}" loading="lazy" decoding="async"><img class="theme-img-dark" src="${safeText(c.img || "")}" alt="" loading="lazy" decoding="async">`
-        : `<img src="${safeText(c.img || "")}" alt="${safeText(c.title)}" loading="lazy" decoding="async">`}</div>
-      <div class="rt-side">
-        <div class="rt-head">
-          <h2>${safeText(c.title)}</h2>
-          <p>${safeText(c.desc || "")}</p>
-          <span class="rt-hint" aria-hidden="true">Hover to explore</span>
-        </div>
-        <ul class="rt-branches"></ul>
-      </div>`;
+      <div class="rt-head">
+        <span class="rt-num">${num}</span>
+        <h2>${safeText(c.title)}</h2>
+        <p>${safeText(c.desc || "")}</p>
+      </div>
+      <ul class="rt-branches"></ul>`;
     const ul = row.querySelector(".rt-branches");
-    (c.branches || []).forEach((b, bi) => {
+    (c.branches || []).forEach((b) => {
       const li = el("li", "rt-branch");
-      li.style.setProperty("--i", bi);
+      const rel = research.filter((r) => (r.topics || []).includes(b.name))
+        .sort((x, y) => (y.highlight === c.title) - (x.highlight === c.title));
+      const countText = rel.length > 0 ? `${rel.length} project${rel.length > 1 ? "s" : ""}` : "Overview";
       const btn = el("button", "rt-node");
       btn.type = "button";
       btn.innerHTML = `
-        <span class="rt-node-name">${safeText(b.name)}</span>
+        <span class="rt-node-top">
+          <span class="rt-node-name">${safeText(b.name)}</span>
+          <span class="rt-arrow" aria-hidden="true">→</span>
+        </span>
         <span class="rt-node-sub">${safeText(b.desc || "")}</span>
-        <span class="rt-arrow" aria-hidden="true">→</span>`;
+        <span class="rt-node-meta">${safeText(countText)}</span>`;
       btn.addEventListener("click", () => {
-        // 관련 연구는 모든 분야에서 찾는다 (예: Low-Power는 여러 연구에 걸침)
-        const rel = research.filter((r) => (r.topics || []).includes(b.name))
-          .sort((x, y) => (y.highlight === c.title) - (x.highlight === c.title)); // 이 분야의 연구를 먼저
+        const isDark = document.documentElement.dataset.theme === "dark";
+        const fallbackOverview = isDark
+          ? "assets/img/research/aca-overview-dark.svg?v=20261227-12"
+          : "assets/img/research/aca-overview-light.svg?v=20261227-12";
+        const modalImg = (rel[0] && (rel[0].img || rel[0].thumb)) || fallbackOverview;
         const topic = {
           kind: "topic",
-          img: c.imgLight || c.img,
+          img: modalImg,
           kicker: "Research Topic",
           title: b.name,
           desc: b.desc,
@@ -385,22 +388,14 @@ function renderResearchPage(research, site) {
       li.appendChild(btn);
       ul.appendChild(li);
     });
-    // 클릭했던 가지에 포커스가 남아 있으면 그 패널이 계속 펼쳐져 있으므로, 다른 패널에 마우스가 오면 포커스를 푼다
-    row.addEventListener("mouseenter", () => {
-      const active = document.activeElement;
-      const activeRow = active && active.closest(".rt-row");
-      if (activeRow && activeRow !== row) active.blur();
-    });
     wrap.appendChild(row);
   });
 
-  // research.html#algorithm 처럼 들어오면, 그려진 뒤 그 분류로 이동
   if (location.hash) {
     const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (target) target.scrollIntoView();
   }
 }
-
 function renderNews(news) {
   const list = document.getElementById("newsList");
   if (!list) return;
