@@ -342,41 +342,37 @@ function renderResearchPage(research, site) {
     .filter((c) => c.items.length || (c.branches || []).length);
 
   wrap.innerHTML = "";
-  cats.forEach((c, ci) => {
+  cats.forEach((c) => {
     const row = el("section", "rt-row");
     row.id = c.id || "";
-    const num = String(ci + 1).padStart(2, "0");
     row.innerHTML = `
-      <div class="rt-head">
-        <span class="rt-num">${num}</span>
-        <h2>${safeText(c.title)}</h2>
-        <p>${safeText(c.desc || "")}</p>
-      </div>
-      <ul class="rt-branches"></ul>`;
+      <div class="rt-visual">${c.imgLight
+        ? `<img class="theme-img-light" src="${safeText(c.imgLight)}" alt="${safeText(c.title)}" loading="lazy" decoding="async"><img class="theme-img-dark" src="${safeText(c.img || "")}" alt="" loading="lazy" decoding="async">`
+        : `<img src="${safeText(c.img || "")}" alt="${safeText(c.title)}" loading="lazy" decoding="async">`}</div>
+      <div class="rt-side">
+        <div class="rt-head">
+          <h2>${safeText(c.title)}</h2>
+          <p>${safeText(c.desc || "")}</p>
+          <span class="rt-hint" aria-hidden="true">Hover to explore</span>
+        </div>
+        <ul class="rt-branches"></ul>
+      </div>`;
     const ul = row.querySelector(".rt-branches");
-    (c.branches || []).forEach((b) => {
+    (c.branches || []).forEach((b, bi) => {
       const li = el("li", "rt-branch");
-      const rel = research.filter((r) => (r.topics || []).includes(b.name))
-        .sort((x, y) => (y.highlight === c.title) - (x.highlight === c.title));
-      const countText = rel.length > 0 ? `${rel.length} project${rel.length > 1 ? "s" : ""}` : "Overview";
+      li.style.setProperty("--i", bi);
       const btn = el("button", "rt-node");
       btn.type = "button";
       btn.innerHTML = `
-        <span class="rt-node-top">
-          <span class="rt-node-name">${safeText(b.name)}</span>
-          <span class="rt-arrow" aria-hidden="true">→</span>
-        </span>
+        <span class="rt-node-name">${safeText(b.name)}</span>
         <span class="rt-node-sub">${safeText(b.desc || "")}</span>
-        <span class="rt-node-meta">${safeText(countText)}</span>`;
+        <span class="rt-arrow" aria-hidden="true">→</span>`;
       btn.addEventListener("click", () => {
-        const isDark = document.documentElement.dataset.theme === "dark";
-        const fallbackOverview = isDark
-          ? "assets/img/research/aca-overview-dark.svg?v=20261227-12"
-          : "assets/img/research/aca-overview-light.svg?v=20261227-12";
-        const modalImg = (rel[0] && (rel[0].img || rel[0].thumb)) || fallbackOverview;
+        const rel = research.filter((r) => (r.topics || []).includes(b.name))
+          .sort((x, y) => (y.highlight === c.title) - (x.highlight === c.title));
         const topic = {
           kind: "topic",
-          img: modalImg,
+          img: c.imgLight || c.img,
           kicker: "Research Topic",
           title: b.name,
           desc: b.desc,
@@ -387,6 +383,11 @@ function renderResearchPage(research, site) {
       });
       li.appendChild(btn);
       ul.appendChild(li);
+    });
+    row.addEventListener("mouseenter", () => {
+      const active = document.activeElement;
+      const activeRow = active && active.closest(".rt-row");
+      if (activeRow && activeRow !== row) active.blur();
     });
     wrap.appendChild(row);
   });
