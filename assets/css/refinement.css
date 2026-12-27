@@ -269,9 +269,9 @@ h3 { font-size: 1.2rem; }
 .input, .select { font-size: .875rem; border-radius: 5px; min-height: 46px; }
 .input { min-width: 0; }
 .seg { border-radius: 0; padding: 0; gap: 24px; background: transparent; border: 0; max-width: 100%; }
-.seg-btn { border: 0; border-bottom: 2.5px solid transparent; border-radius: 0; font-size: 1rem; font-weight: 500; padding: 6px 2px 7px; background: transparent; color: var(--muted); transition: color .15s ease, border-color .15s ease; }
-.seg-btn:hover { color: #122661; background: transparent; border-bottom-color: #b7c9e2; }
-.seg-btn.active, .seg-btn.active:hover { background: transparent; border-bottom-color: #3162C4; color: #122661; font-weight: 700; }
+.seg-btn { border: 0; border-bottom: 2px solid transparent; border-radius: 0; font-size: 1rem; font-weight: 500; padding: 6px 0 5px; background: transparent; color: var(--muted); transition: color .15s ease, border-color .15s ease; }
+.seg-btn:hover { color: #122661; background: transparent; border: 0; border-bottom: 2px solid #b7c9e2; }
+.seg-btn.active, .seg-btn.active:hover { background: transparent; border: 0; border-bottom: 2px solid #3162C4; color: #122661; font-weight: 700; }
 .pub-year { margin-top: 40px; }
 .pub-year-head { padding: 0; margin-bottom: 12px; }
 .pub-year-head h2 { font-size: 1.5rem; font-weight: 500; color: var(--blue-dark); }
@@ -706,7 +706,7 @@ a.member-card-value:hover { color: var(--blue); }
   [data-theme="dark"] .nav-menu { background: #09254b; border-color: #ffffff1c; box-shadow: 0 16px 36px #061b3740; }
 }
 [data-theme="dark"] .lightbox-nav-btn:hover { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
-[data-theme="dark"] .seg-btn:hover { color: #ffffff; background: transparent; border-bottom-color: #4a6a99; }
-[data-theme="dark"] .seg-btn.active, [data-theme="dark"] .seg-btn.active:hover { background: transparent; border-bottom-color: #7fb2ff; color: #ffffff; font-weight: 700; }
+[data-theme="dark"] .seg-btn:hover { color: #ffffff; background: transparent; border: 0; border-bottom: 2px solid #4a6a99; }
+[data-theme="dark"] .seg-btn.active, [data-theme="dark"] .seg-btn.active:hover { background: transparent; border: 0; border-bottom: 2px solid #7fb2ff; color: #ffffff; font-weight: 700; }
 [data-theme="dark"] .pub-year.gallery-year { background: transparent; border-color: transparent; }
 [data-theme="dark"] .pub-year.gallery-year + .gallery-year { border-top-color: var(--line); }
