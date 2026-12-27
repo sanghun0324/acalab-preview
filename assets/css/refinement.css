@@ -173,12 +173,12 @@ h3 { font-size: 1.2rem; }
 
 /* ===== Research 페이지: 분류 그림(세로) + 마우스를 올리면 뻗는 가지 + 가지 클릭 → 팝업 (깔끔한 브랜드 톤) ===== */
 .research-sections { gap: 0; }
-.rs-cats { display: flex; flex-direction: column; gap: 24px; margin-top: 40px; }
-.rt-row { --cy: #559CF4; --cy2: #7EC1FF; display: grid; grid-template-columns: 300px minmax(0, 1fr); align-items: stretch; overflow: hidden; border: 1px solid #26395a; border-radius: 10px; background: transparent; color: #fff; transition: box-shadow .25s ease, border-color .25s ease; }
-.rt-row:hover, .rt-row:has(:focus-visible) { border-color: #4f8ef7; box-shadow: 0 12px 32px #03102840; }
-.rt-visual { position: relative; align-self: center; padding: 18px 0 18px 18px; }
-.rt-visual img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 8px; border: 1px solid #26395a; transition: filter .25s ease; }
-.rt-side { display: flex; flex-direction: column; justify-content: center; padding: 28px 36px 28px 0; min-width: 0; }
+.rs-cats { display: flex; flex-direction: column; gap: 0; margin-top: 8px; }
+.rt-row { --cy: #559CF4; --cy2: #7EC1FF; display: grid; grid-template-columns: 280px minmax(0, 1fr); align-items: center; gap: 0; padding: 32px 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; color: #fff; }
+.rt-row:first-child { border-top: 0; }
+.rt-visual { position: relative; align-self: center; padding: 0; }
+.rt-visual img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border: 0; border-radius: 0; box-shadow: none; }
+.rt-side { display: flex; flex-direction: column; justify-content: center; padding: 8px 0; min-width: 0; }
 .rt-head { padding-left: 34px; margin-bottom: 14px; }
 .rt-head h2 { margin: 0 0 6px; font-family: "Space Grotesk", var(--font); font-size: clamp(1.5rem, 2.4vw, 1.875rem); font-weight: 600; color: #fff; }
 .rt-head p { margin: 0; max-width: 46ch; font-size: .9375rem; line-height: 1.6; color: #9fb6d6; }
@@ -219,9 +219,7 @@ h3 { font-size: 1.2rem; }
 :root:not([data-theme="dark"]) .theme-img-dark { display: none !important; }
 .overview-media--key-direction img { border-radius: 6px; }
 /* 라이트 모드: 모눈종이/과한 그라데이션 제거, 깨끗한 흰 바탕 + ACA 브랜드 블루 가지선 */
-:root:not([data-theme="dark"]) .rt-row { --cy: #3162C4; --cy2: #3162C4; border-color: #d4dfed; color: #122661; background: transparent; }
-:root:not([data-theme="dark"]) .rt-row:hover, :root:not([data-theme="dark"]) .rt-row:has(:focus-visible) { border-color: #9cb8df; box-shadow: 0 10px 28px #12266112; }
-:root:not([data-theme="dark"]) .rt-visual img { border-color: #dde6f2; box-shadow: none; }
+:root:not([data-theme="dark"]) .rt-row { --cy: #3162C4; --cy2: #3162C4; border-top-color: var(--line); color: #122661; background: transparent; }
 :root:not([data-theme="dark"]) .rt-head h2 { color: #122661; }
 :root:not([data-theme="dark"]) .rt-head p, :root:not([data-theme="dark"]) .rt-node-sub { color: #52637c; }
 :root:not([data-theme="dark"]) .rt-branches::before { background: linear-gradient(90deg, transparent, var(--cy)); }
