@@ -498,7 +498,7 @@ function renderNews(news) {
   if (!list) return;
 
   list.innerHTML = "";
-  const SHOW = 10; // 처음엔 최근 10개만, 나머지는 "More news"로 펼침
+  const SHOW = 6; // 처음엔 최근 6개만, 나머지는 "More news"로 펼침
   news.forEach((n, idx) => {
     const card = el("article", "card glass news-card");
 
@@ -1744,7 +1744,6 @@ async function main() {
       fetchJSON("data/gallery.json"), fetchJSON("data/research.json")
     ]);
     initHeroCarousel(selectHeroSlides(researchRaw, galleryRaw));
-    initHighlightModal(researchRaw);
   } else if (page === "members") {
     const [members, pubs] = await Promise.all([
       fetchJSON("data/members.json"), fetchJSON("data/publications.json")

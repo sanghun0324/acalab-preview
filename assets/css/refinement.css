@@ -84,7 +84,9 @@ h3 { font-size: 1.2rem; }
 .carousel-overlay { padding: 35px 20px 18px; background: linear-gradient(transparent, #081a35df); backdrop-filter: none; }
 .carousel-title { font-size: .9375rem; font-weight: 600; letter-spacing: 0; }
 .carousel-cap { font-size: .8125rem; color: #e0e8f4; line-height: 1.5; }
-.carousel-btn { width: 36px; height: 36px; font-size: .875rem; background: #0d284db8; opacity: 1; }
+.carousel-btn { width: 36px; height: 36px; font-size: .875rem; background: #0d284db8; opacity: .4; transition: opacity .2s ease, background .2s ease; }
+.carousel:hover .carousel-btn { opacity: .75; }
+.carousel-btn:hover, .carousel-btn:focus-visible { opacity: 1; background: #0d284de6; }
 .carousel-btn.prev { left: 10px; }
 .carousel-btn.next { right: 10px; }
 .carousel-dots { gap: 4px; padding-top: 13px; }
@@ -115,10 +117,12 @@ h3 { font-size: 1.2rem; }
 .link, .details-link { padding: 0 0 3px; border: 0; border-bottom: 1px solid #adc1df; border-radius: 0; background: transparent; font-size: .875rem; font-weight: 500; line-height: 1.6; }
 .link:hover, .details-link:hover { color: var(--blue); border-color: var(--blue); }
 .grid-3, .grid-2 { gap: 28px; }
-.section.alt h2 { margin-bottom: 28px; }
-.highlight-link { border-radius: 10px; overflow: hidden; background: transparent; }
-.highlight-img-only { border-radius: 10px; }
-.highlight-link:hover .highlight-img-only { transform: none; opacity: 1; filter: brightness(1.08); }
+.section.alt .section-head { margin-bottom: 26px; }
+.highlight-link { display: block; border: 1px solid transparent; border-radius: 10px; overflow: hidden; background: transparent; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.highlight-img-only { border-radius: 9px; }
+.highlight-link:hover, .highlight-link:focus-visible { transform: translateY(-3px); border-color: #c5d6ec; box-shadow: 0 10px 26px #12266114; outline: none; }
+[data-theme="dark"] .highlight-link:hover, [data-theme="dark"] .highlight-link:focus-visible { border-color: #3a5684; box-shadow: 0 10px 26px #03102850; }
+.highlight-link:hover .highlight-img-only { transform: none; opacity: 1; filter: none; }
 /* ===== Research Highlights 팝업 (홈 하단 하이라이트 클릭) ===== */
 .highlight-link { cursor: pointer; }
 .rh-modal { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 24px 16px; visibility: hidden; opacity: 0; transition: opacity .2s ease, visibility 0s linear .2s; }

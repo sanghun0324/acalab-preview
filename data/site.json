@@ -5,7 +5,7 @@
     "org": "Yonsei University / School of Electrical and Electronic Engineering",
     "kicker": "SW-HW Co-Design for Next-Gen. Digital Systems",
     "lead": "We build efficient digital systems — from AI algorithm to hardware accelerators and memory-centric computing platforms.",
-    "keywords": [ "AI Accelerator", "Software-Hardware Co-Design", "Hardware-Efficient AI Algroithm", "SoC and Processing-in-Memory"],
+    "keywords": [ "AI Accelerator", "Software-Hardware Co-Design", "Hardware-Efficient AI Algorithm", "SoC and Processing-in-Memory"],
     "heroBadge": "Now recruiting",
     "heroNote": "Edit numbers/contents in JSON — pages update automatically."
   },
