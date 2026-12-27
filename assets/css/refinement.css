@@ -588,23 +588,26 @@ a.member-card-value:hover { color: var(--blue); }
 .pi-links { align-items: center; }
 .pi-link-icon { gap: 7px; }
 .pi-link-icon svg { width: 16px; height: 16px; flex-shrink: 0; }
-.pi-layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px; align-items: start; }
-.pi-side { position: sticky; top: 112px; padding: 24px; }
+.pi-layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 44px; align-items: start; }
+.pi-wrap .card { background: transparent; border: 0; border-radius: 0; padding: 0; }
+.pi-wrap .card-title { font-size: 1.25rem; font-weight: 700; color: var(--blue-dark); margin-bottom: 12px; }
+.pi-side { position: sticky; top: 112px; padding: 0; }
 .pi-side-photo { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 5px; }
 .pi-side-address { margin: 18px 0 0; font-size: .875rem; line-height: 1.65; color: var(--muted); }
 .pi-side-divider { margin: 16px 0; border: 0; border-top: 1px solid var(--line); }
 .pi-side-contact { margin: 0; font-size: .875rem; color: var(--muted); overflow-wrap: anywhere; }
 .pi-side-contact a { color: inherit; }
 .pi-side .pi-links { margin-top: 14px; }
-.pi-main { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
-.pi-main .card { padding: 24px; }
-/* PI 페이지 카드: 배경색 없이 깔끔한 테두리만 유지 */
-.pi-wrap .card { background: transparent; border-color: var(--line); }
+.pi-main { display: flex; flex-direction: column; gap: 0; min-width: 0; }
+.pi-main .pi-intro-card { padding: 0 0 28px; }
+.pi-main .pi-bottom { gap: 0; }
+.pi-main .pi-bottom > .card { border-top: 1px solid var(--line); padding: 28px 0; }
+.pi-main .pi-bottom > .card:last-child { padding-bottom: 0; }
 .pi-wrap .pub-link { background: #fff; }
 @media (max-width: 980px) {
-  .pi-layout { grid-template-columns: 1fr; }
-  .pi-side { position: static; }
-  .pi-side-photo { max-width: 260px; }
+  .pi-layout { grid-template-columns: 1fr; gap: 32px; }
+  .pi-side { position: static; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .pi-side-photo { max-width: 240px; }
 }
 /* ===== Dark mode (html[data-theme="dark"], 헤더의 해/달 버튼으로 전환) ===== */
 :root { color-scheme: light; }
@@ -639,7 +642,9 @@ a.member-card-value:hover { color: var(--blue); }
 [data-theme="dark"] .split-media { background: #ffffff0a; }
 [data-theme="dark"] .member-email { background: transparent; }
 [data-theme="dark"] .member-role, [data-theme="dark"] .member-card-label { color: #9dbbe3; }
-[data-theme="dark"] .member, [data-theme="dark"] .member-pi, [data-theme="dark"] .member-student, [data-theme="dark"] .pi-wrap .card { background: transparent; border-color: var(--line); }
+[data-theme="dark"] .member, [data-theme="dark"] .member-pi, [data-theme="dark"] .member-student { background: transparent; border-color: var(--line); }
+[data-theme="dark"] .pi-wrap .card { background: transparent; border-color: transparent; }
+[data-theme="dark"] .pi-main .pi-bottom > .card { border-top-color: var(--line); }
 [data-theme="dark"] .member-pi { border-left-color: #4a7fd1; border-right-color: #4a7fd1; }
 [data-theme="dark"] .member-student:hover { border-color: #4a6c9c; }
 [data-theme="dark"] .member-detail { background: var(--bg); border-color: #3a5683; }
