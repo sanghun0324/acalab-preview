@@ -318,7 +318,7 @@ h3 { font-size: 1.2rem; }
 .member { gap: 22px; padding: 24px; background: #fff; }
 .member > div:last-child { min-width: 0; overflow-wrap: anywhere; }
 #piGrid { grid-template-columns: 1fr; }
-.member-pi { background: transparent; border-left: 2px solid #2a5ca0; align-items: center; }
+.member-pi { background: transparent; border-left: 2px solid #2a5ca0; border-right: 2px solid #2a5ca0; align-items: center; }
 .member-pi .avatar, .member-pi .avatar-img { width: 180px; height: 240px; border-radius: 5px; }
 .member-student .avatar, .member-student .avatar-img { width: 138px; height: 184px; border-radius: 5px; }
 .member-role { font-size: .875rem; font-weight: 500; color: #36547b; margin-top: 4px; }
@@ -640,7 +640,7 @@ a.member-card-value:hover { color: var(--blue); }
 [data-theme="dark"] .member-email { background: transparent; }
 [data-theme="dark"] .member-role, [data-theme="dark"] .member-card-label { color: #9dbbe3; }
 [data-theme="dark"] .member, [data-theme="dark"] .member-pi, [data-theme="dark"] .member-student, [data-theme="dark"] .pi-wrap .card { background: transparent; border-color: var(--line); }
-[data-theme="dark"] .member-pi { border-left-color: #4a7fd1; }
+[data-theme="dark"] .member-pi { border-left-color: #4a7fd1; border-right-color: #4a7fd1; }
 [data-theme="dark"] .member-student:hover { border-color: #4a6c9c; }
 [data-theme="dark"] .member-detail { background: var(--bg); border-color: #3a5683; }
 [data-theme="dark"] .member-detail .member-detail-section h3,
