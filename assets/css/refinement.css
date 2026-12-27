@@ -377,7 +377,7 @@ h3 { font-size: 1.2rem; }
 .lightbox-photo { position: relative; overflow: hidden; background: #0d1626; display: flex; align-items: center; justify-content: center; }
 .lightbox-panel.is-landscape .lightbox-photo { width: min(748px, calc(100vw - 28px), calc((100dvh - 150px) * 4 / 3)); aspect-ratio: 4 / 3; }
 .lightbox-panel.is-portrait .lightbox-photo { width: min(480px, calc(100vw - 28px), calc((100dvh - 150px) * 3 / 4)); aspect-ratio: 3 / 4; }
-.lightbox-panel .lightbox-photo img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; display: block; cursor: zoom-in; transform-origin: 0 0; }
+.lightbox-panel .lightbox-photo img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; object-position: center; display: block; cursor: zoom-in; transform-origin: 0 0; }
 .lightbox-panel .lightbox-photo img.zoomed { cursor: grab; touch-action: none; }
 .lightbox-panel .lightbox-photo img.zoomed:active { cursor: grabbing; }
 .lightbox-zoom-btn.active { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
