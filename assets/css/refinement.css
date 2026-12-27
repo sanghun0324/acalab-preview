@@ -292,8 +292,11 @@ h3 { font-size: 1.2rem; }
 [data-theme="dark"] .pub-badge-row .pub-link:hover { background: rgba(96, 165, 250, 0.24); border-color: rgba(147, 197, 253, 0.75); color: #ffffff; }
 .pub-detail { min-width: 0; }
 .members-sections { gap: 44px; }
-.block-head { margin-bottom: 18px; }
-.block-head h2 { font-size: 1.4rem; font-weight: 500; }
+.block-head { margin-bottom: 22px; padding-bottom: 10px; border-bottom: 2px solid #9cb0c9; }
+.block-head h2 { margin: 0; font-size: 1.5rem; font-weight: 700; color: var(--blue-dark); }
+[data-theme="dark"] .block-head { border-bottom-color: #4a6a99; }
+#alumni .block-head { margin-bottom: 6px; }
+.alumni-list { border-top: 0; }
 .member-grid { gap: 24px; }
 .member { gap: 22px; padding: 24px; background: #fff; }
 .member > div:last-child { min-width: 0; overflow-wrap: anywhere; }
