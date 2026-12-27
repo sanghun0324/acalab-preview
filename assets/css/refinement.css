@@ -678,15 +678,16 @@ a.member-card-value:hover { color: var(--blue); }
 .member-card-value.member-email-link { overflow-wrap: normal; }
 .member-email-link span { white-space: nowrap; }
 
-/* Dark mode header (reverts header to deep navy #09254b with matching dark-header logo) */
-[data-theme="dark"] .header { background: #09254b; border-bottom-color: #ffffff14; }
+/* Dark mode header (matches dark page background --bg #0d1726 with dark-header logo) */
+[data-theme="dark"] .header { background: var(--bg); border-bottom-color: #ffffff14; }
+[data-theme="dark"] .nav-submenu { background: var(--bg); }
 [data-theme="dark"] .nav-menu a { color: #d5e2f5; }
 [data-theme="dark"] .nav-menu a.active, [data-theme="dark"] .nav-menu a:hover { color: #ffffff; border-bottom-color: #a7cbff; }
 [data-theme="dark"] .nav-toggle { color: #ffffff; border-color: #ffffff38; background: transparent; }
 [data-theme="dark"] .theme-toggle { border-color: #ffffff2e; color: #d5e2f5; }
 [data-theme="dark"] .theme-toggle:hover { color: #ffffff; border-color: #a7cbff; background: #ffffff14; }
 @media (max-width: 860px) {
-  [data-theme="dark"] .nav-menu { background: #09254b; border-color: #ffffff1c; box-shadow: 0 16px 36px #061b3740; }
+  [data-theme="dark"] .nav-menu { background: var(--bg); border-color: #ffffff1c; box-shadow: 0 16px 36px #061b3740; }
 }
 [data-theme="dark"] .lightbox-nav-btn:hover { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
 [data-theme="dark"] .seg-btn:hover { color: #ffffff; background: transparent; border: 0; border-bottom: 2px solid #4a6a99; }
