@@ -28,7 +28,7 @@
   --shadow: none;
   --shadow-strong: 0 18px 48px #031a4030;
   --max: 1200px;
-  --font: "Pretendard Variable", Pretendard, "Segoe UI Variable", "Segoe UI", -apple-system, BlinkMacSystemFont,
+  --font: "Space Grotesk", "Pretendard Variable", Pretendard, "Segoe UI Variable", "Segoe UI", -apple-system, BlinkMacSystemFont,
     "Noto Sans KR", Arial, sans-serif;
 }
 html { scroll-behavior: smooth; scroll-padding-top: 110px; }
