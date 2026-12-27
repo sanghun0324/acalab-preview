@@ -119,34 +119,40 @@ text { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe U
 <rect x="470.0" y="442.0" width="262.0" height="156.0" rx="2" fill="#f8fafc" stroke="#7da2d9" stroke-width="1.4"/>
 <line x1="434.0" y1="472.0" x2="463.1" y2="472.0" stroke="#3162C4" stroke-width="1.8"/>
 <polygon points="468.0,472.0 461.0,474.8 461.0,469.2" fill="#3162C4"/>
-<rect x="487.0" y="455.0" width="48.0" height="34.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
-<text x="511.0" y="472.5" font-size="14" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
-<rect x="547.0" y="455.0" width="48.0" height="34.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
-<text x="571.0" y="472.5" font-size="14" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
-<rect x="607.0" y="455.0" width="48.0" height="34.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
-<text x="631.0" y="472.5" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
-<rect x="667.0" y="455.0" width="48.0" height="34.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
-<text x="691.0" y="472.5" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="491.0" y="454.0" width="36.0" height="36.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
+<text x="509.0" y="472.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="537.0" y="454.0" width="36.0" height="36.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
+<text x="555.0" y="472.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="583.0" y="454.0" width="36.0" height="36.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
+<text x="601.0" y="472.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="629.0" y="454.0" width="36.0" height="36.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
+<text x="647.0" y="472.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="675.0" y="454.0" width="36.0" height="36.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
+<text x="693.0" y="472.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
 <line x1="434.0" y1="520.0" x2="463.1" y2="520.0" stroke="#3162C4" stroke-width="1.8"/>
 <polygon points="468.0,520.0 461.0,522.8 461.0,517.2" fill="#3162C4"/>
-<rect x="487.0" y="503.0" width="48.0" height="34.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
-<text x="511.0" y="520.5" font-size="14" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
-<rect x="547.0" y="503.0" width="48.0" height="34.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
-<text x="571.0" y="520.5" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
-<rect x="607.0" y="503.0" width="48.0" height="34.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
-<text x="631.0" y="520.5" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
-<rect x="667.0" y="503.0" width="48.0" height="34.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
-<text x="691.0" y="520.5" font-size="14" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="491.0" y="502.0" width="36.0" height="36.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<text x="509.0" y="520.5" font-size="13" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="537.0" y="502.0" width="36.0" height="36.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
+<text x="555.0" y="520.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="583.0" y="502.0" width="36.0" height="36.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
+<text x="601.0" y="520.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="629.0" y="502.0" width="36.0" height="36.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
+<text x="647.0" y="520.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="675.0" y="502.0" width="36.0" height="36.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<text x="693.0" y="520.5" font-size="13" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
 <line x1="434.0" y1="568.0" x2="463.1" y2="568.0" stroke="#3162C4" stroke-width="1.8"/>
 <polygon points="468.0,568.0 461.0,570.8 461.0,565.2" fill="#3162C4"/>
-<rect x="487.0" y="551.0" width="48.0" height="34.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
-<text x="511.0" y="568.5" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
-<rect x="547.0" y="551.0" width="48.0" height="34.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
-<text x="571.0" y="568.5" font-size="14" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
-<rect x="607.0" y="551.0" width="48.0" height="34.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
-<text x="631.0" y="568.5" font-size="14" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
-<rect x="667.0" y="551.0" width="48.0" height="34.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
-<text x="691.0" y="568.5" font-size="14" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="491.0" y="550.0" width="36.0" height="36.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<text x="509.0" y="568.5" font-size="13" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="537.0" y="550.0" width="36.0" height="36.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<text x="555.0" y="568.5" font-size="13" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="583.0" y="550.0" width="36.0" height="36.0" rx="2" fill="#3162C4" stroke="#3162C4" stroke-width="1.2"/>
+<text x="601.0" y="568.5" font-size="13" font-weight="500" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="629.0" y="550.0" width="36.0" height="36.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<text x="647.0" y="568.5" font-size="13" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
+<rect x="675.0" y="550.0" width="36.0" height="36.0" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<text x="693.0" y="568.5" font-size="13" font-weight="500" fill="#475569" text-anchor="middle" dominant-baseline="middle">PE</text>
 <line x1="737.9" y1="520.0" x2="750.1" y2="520.0" stroke="#64748b" stroke-width="1.5"/>
 <polygon points="754.0,520.0 748.4,522.2 748.4,517.8" fill="#64748b"/>
 <polygon points="734.0,520.0 739.6,517.8 739.6,522.2" fill="#64748b"/>
