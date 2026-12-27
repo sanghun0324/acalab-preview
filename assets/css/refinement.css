@@ -365,9 +365,9 @@ h3 { font-size: 1.2rem; }
 .gallery-item { border: 0; box-shadow: none; border-radius: 0; background: transparent; }
 .gallery-item:hover { transform: none; }
 .gallery-media, .gallery-item > .gallery-thumb { border-radius: 6px; overflow: hidden; }
-.gallery-cap { padding: 12px 0 0; background: transparent; }
-.gallery-title { font-weight: 500; font-size: 1.0625rem; }
-.gallery-sub { font-size: .8125rem; color: var(--muted); }
+.gallery-cap { padding: 4px 0 0; background: transparent; }
+.gallery-title { font-weight: 500; font-size: 1.0625rem; line-height: 1.3; margin: 0; }
+.gallery-sub { font-size: .8125rem; color: var(--muted); line-height: 1.3; margin-top: 2px; }
 .mini-nav { opacity: .35; width: 36px; height: 36px; background: #0d284da8; transition: opacity .18s ease, background .18s ease; }
 .gallery-mini-slider:hover .mini-nav { opacity: .55; }
 .mini-nav:hover, .mini-nav:focus-visible { opacity: 1; background: #0d284de6; }
