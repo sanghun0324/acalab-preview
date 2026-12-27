@@ -373,10 +373,15 @@ h3 { font-size: 1.2rem; }
 .lightbox-nav-btn:hover { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
 .lightbox-count { font-size: .875rem; font-weight: 600; color: var(--muted); min-width: 38px; text-align: center; font-variant-numeric: tabular-nums; }
 .lightbox-count:empty { display: none; }
-.lightbox-photo { position: relative; min-width: 200px; min-height: 200px; overflow: hidden; }
-.lightbox-photo img { cursor: zoom-in; transform-origin: 0 0; }
-.lightbox-photo img.zoomed { cursor: grab; touch-action: none; }
-.lightbox-photo img.zoomed:active { cursor: grabbing; }
+/* 가로 양식(최소 가로 사진 749x561 기준 4:3) / 세로 양식(3:4)으로 팝업 프레임 크기 통일 */
+.lightbox-photo { position: relative; overflow: hidden; background: #0d1626; display: flex; align-items: center; justify-content: center; }
+.lightbox-panel.is-landscape .lightbox-photo { width: min(748px, calc(100vw - 28px), calc((100dvh - 150px) * 4 / 3)); aspect-ratio: 4 / 3; }
+.lightbox-panel.is-portrait .lightbox-photo { width: min(480px, calc(100vw - 28px), calc((100dvh - 150px) * 3 / 4)); aspect-ratio: 3 / 4; }
+.lightbox-panel .lightbox-photo img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; display: block; cursor: zoom-in; transform-origin: 0 0; }
+.lightbox-panel .lightbox-photo img.zoomed { cursor: grab; touch-action: none; }
+.lightbox-panel .lightbox-photo img.zoomed:active { cursor: grabbing; }
+.lightbox-zoom-btn.active { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
+.lightbox-zoom-btn.active .zoom-plus { display: none; }
 @media (max-width: 560px) {
   .lightbox-meta { padding: 12px 14px 14px; gap: 12px; }
   .lightbox-nav-btn { width: 34px; height: 34px; font-size: .9375rem; }
@@ -685,3 +690,4 @@ a.member-card-value:hover { color: var(--blue); }
   [data-theme="dark"] .nav-menu { background: #09254b; border-color: #ffffff1c; box-shadow: 0 16px 36px #061b3740; }
 }
 [data-theme="dark"] .lightbox-nav-btn:hover { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
+[data-theme="dark"] .lightbox-zoom-btn.active { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
