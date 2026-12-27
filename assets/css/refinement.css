@@ -365,17 +365,22 @@ h3 { font-size: 1.2rem; }
 .lightbox-close { z-index: 2; border-radius: 4px; }
 .lightbox-title { font-weight: 600; }
 /* 창이 사진 크기에 딱 맞는다. 긴 제목이 창을 넓히지 않게 width: 0 + min-width: 100% */
-.lightbox-meta { background: var(--card); padding-bottom: 18px; width: 0; min-width: 100%; }
+.lightbox-meta { background: var(--card); padding: 14px 18px 16px; width: 0; min-width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.lightbox-info { min-width: 0; }
+.lightbox-meta .tag-row:empty { display: none; }
+.lightbox-nav { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.lightbox-nav-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; padding: 0; border-radius: 8px; border: 1px solid var(--line); background: var(--bg-soft); color: var(--text); font-size: 1rem; line-height: 1; cursor: pointer; transition: background .15s ease, border-color .15s ease, color .15s ease; }
+.lightbox-nav-btn:hover { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
+.lightbox-count { font-size: .875rem; font-weight: 600; color: var(--muted); min-width: 38px; text-align: center; font-variant-numeric: tabular-nums; }
+.lightbox-count:empty { display: none; }
 .lightbox-photo { position: relative; min-width: 200px; min-height: 200px; overflow: hidden; }
 .lightbox-photo img { cursor: zoom-in; transform-origin: 0 0; }
 .lightbox-photo img.zoomed { cursor: grab; touch-action: none; }
 .lightbox-photo img.zoomed:active { cursor: grabbing; }
-/* 사진 비율이 바뀌어도 화살표는 화면 양쪽 같은 자리에 둔다 */
-.lightbox-photo .mini-nav { position: fixed; }
-.lightbox-photo .prev { left: max(8px, 50vw - 650px); }
-.lightbox-photo .next { right: max(8px, 50vw - 650px); }
-.lightbox-count { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); padding: 3px 11px; border-radius: 99px; background: #0d284db8; color: #fff; font-size: .8125rem; }
-.lightbox-count:empty { display: none; }
+@media (max-width: 560px) {
+  .lightbox-meta { padding: 12px 14px 14px; gap: 12px; }
+  .lightbox-nav-btn { width: 34px; height: 34px; font-size: .9375rem; }
+}
 .footer { background: #f4f7fc; padding: 36px 0; }
 .footer-grid { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .footer-title { font-weight: 500; font-size: .9375rem; margin-bottom: 5px; }
@@ -679,3 +684,4 @@ a.member-card-value:hover { color: var(--blue); }
 @media (max-width: 860px) {
   [data-theme="dark"] .nav-menu { background: #09254b; border-color: #ffffff1c; box-shadow: 0 16px 36px #061b3740; }
 }
+[data-theme="dark"] .lightbox-nav-btn:hover { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
