@@ -60,6 +60,7 @@ h3 { font-size: 1.2rem; }
 .nav-menu { gap: 64px; }
 .nav-menu a { padding: 6px 0 5px; border-radius: 0; font-size: 1.0625rem; font-weight: 500; color: #2b3f5c; border-bottom: 2px solid transparent; }
 .nav-menu a.active, .nav-menu a:hover { background: transparent; color: #122661; border-bottom-color: #3162C4; }
+.nav-menu a.active { font-weight: 700; }
 .nav-toggle { border-radius: 5px; min-height: 44px; font-size: .875rem; color: #122661; border-color: #d5dfec; background: #f5f8fc; }
 
 /* Keep the original introduction and carousel, with calmer proportions. */
