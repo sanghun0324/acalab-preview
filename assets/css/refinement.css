@@ -274,18 +274,16 @@ h3 { font-size: 1.2rem; }
 .seg-btn { border: 0; border-bottom: 2px solid transparent; border-radius: 0; font-size: 1rem; font-weight: 500; line-height: 1.25; padding: 4px 0 5px; background: transparent; color: var(--muted); transition: color .15s ease, border-color .15s ease; }
 .seg-btn:hover { color: #122661; background: transparent; border: 0; border-bottom: 2px solid #b7c9e2; }
 .seg-btn.active, .seg-btn.active:hover { background: transparent; border: 0; border-bottom: 2px solid #3162C4; color: #122661; font-weight: 700; }
-.pub-year { margin-top: 40px; }
+.pub-year { margin-top: 44px; padding: 0; background: transparent; border: 0; border-radius: 0; }
+.pub-year:first-child { margin-top: 8px; }
 .pub-year-head { padding: 0; margin-bottom: 12px; }
-.pub-year-head h2 { font-size: 1.5rem; font-weight: 500; color: var(--blue-dark); }
+.pub-year-head h2 { font-size: 1.5rem; font-weight: 700; color: var(--blue-dark); }
 .pub-list { list-style: none; padding: 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; }
-/* Publications: 연도별 묶음을 옅은 청회색 박스로 구분 */
-.pub-year { padding: 22px 28px 6px; background: #f3f6fb; border: 1px solid #d9e2ee; border-radius: 8px; }
-.pub-year .pub-list { background: transparent; }
-@media (max-width: 560px) { .pub-year { padding: 18px 16px 4px; } }
-/* Publications: 연도 밑 선은 굵고 진하게, 논문 사이 선도 연도 박스 위에서 보이게 */
-.pub-year .pub-list { border-top: 1px solid #9cb0c9; }
-.pub-year .pub-item { border-bottom-color: #c9d5e4; }
-.pub-year .pub-item:last-child { padding-bottom: 16px; }
+/* Publications: 배경 박스 없이 연도 밑 또렷한 선 + 논문 사이 옅은 선으로 구분 */
+.pub-year .pub-list { background: transparent; border-top: 2px solid #9cb0c9; }
+.pub-year .pub-item { border-bottom-color: #e2e8f0; }
+.pub-year .pub-item:last-child { border-bottom: 0; padding-bottom: 8px; }
+@media (max-width: 560px) { .pub-year { margin-top: 32px; padding: 0; } }
 [data-theme="dark"] .pub-year .pub-list { border-top: 2px solid #4a6a99; }
 [data-theme="dark"] .pub-year .pub-item { border-bottom-color: #2c4266; }
 /* News: Publications와 같은 구분선 */
@@ -630,7 +628,7 @@ a.member-card-value:hover { color: var(--blue); }
 [data-theme="dark"] .input,
 [data-theme="dark"] .select { background: var(--card); }
 [data-theme="dark"] .pub-list { background: transparent; }
-[data-theme="dark"] .pub-year { background: var(--card); border-color: var(--line); }
+[data-theme="dark"] .pub-year { background: transparent; border-color: transparent; }
 [data-theme="dark"] .footer { background: #0a1322; }
 [data-theme="dark"] .page-head { border-bottom-color: #2b4166; }
 [data-theme="dark"] .link, [data-theme="dark"] .details-link { border-bottom-color: #3d5a86; }
