@@ -50,7 +50,7 @@ h3 { font-size: 1.2rem; }
 .skip-link:focus { top: 12px; }
 
 /* A quiet masthead, with a precise underline instead of navigation pills. */
-.header { background: #09254b; border-bottom: 1px solid #ffffff14; }
+.header { background: #ffffff; border-bottom: 1px solid var(--line); }
 .nav { min-height: 88px; gap: 24px; }
 .brand { gap: 16px; min-width: 0; }
 .brand:hover { text-decoration: none; }
@@ -58,9 +58,9 @@ h3 { font-size: 1.2rem; }
 .brand-name { font-size: .875rem; font-weight: 500; letter-spacing: .015em; line-height: 1.5; max-width: 210px; }
 /* "Algorithm, Circuits, Architecture" 워드마크 이미지 (assets/img/aca-wordmark.png) */
 .nav-menu { gap: 64px; }
-.nav-menu a { padding: 29px 0 27px; border-radius: 0; font-size: 1.0625rem; font-weight: 500; color: #d5e2f5; border-bottom: 2px solid transparent; }
-.nav-menu a.active, .nav-menu a:hover { background: transparent; color: white; border-bottom-color: #a7cbff; }
-.nav-toggle { border-radius: 5px; min-height: 44px; font-size: .875rem; }
+.nav-menu a { padding: 29px 0 27px; border-radius: 0; font-size: 1.0625rem; font-weight: 500; color: #2b3f5c; border-bottom: 2px solid transparent; }
+.nav-menu a.active, .nav-menu a:hover { background: transparent; color: #122661; border-bottom-color: #3162C4; }
+.nav-toggle { border-radius: 5px; min-height: 44px; font-size: .875rem; color: #122661; border-color: #d5dfec; background: #f5f8fc; }
 
 /* Keep the original introduction and carousel, with calmer proportions. */
 .hero { padding: 76px 0 64px; background: linear-gradient(115deg, #10366e 0%, #174583 65%, #205398 100%); border: 0; }
@@ -393,7 +393,7 @@ h3 { font-size: 1.2rem; }
   .nav { min-height: 76px; }
   .brand-mark { width: 128px; height: 60px; }
   .brand-name { max-width: 190px; }
-  .nav-menu { top: 76px; right: 24px; width: min(280px, calc(100vw - 48px)); padding: 12px 20px; border-radius: 5px; gap: 0; align-items: stretch; background: #09254b; box-shadow: 0 16px 36px #061b3740; }
+  .nav-menu { top: 76px; right: 24px; width: min(280px, calc(100vw - 48px)); padding: 12px 20px; border-radius: 5px; gap: 0; align-items: stretch; background: #ffffff; border: 1px solid var(--line); box-shadow: 0 16px 36px #061b371c; }
   .nav-menu a { display: block; padding: 12px 0; }
   .hero { padding: 48px 0 38px; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
@@ -637,8 +637,8 @@ a.member-card-value:hover { color: var(--blue); }
 /* 해/달 전환 버튼 (main.js가 헤더에 추가) */
 .nav-menu { margin-left: auto; }
 @media (min-width: 861px) { .theme-toggle { margin-left: 16px; } }
-.theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 36px; height: 36px; padding: 0; border: 1px solid #ffffff2e; border-radius: 50%; background: transparent; color: #d5e2f5; }
-.theme-toggle:hover { color: #fff; border-color: #a7cbff; background: #ffffff14; }
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 36px; height: 36px; padding: 0; border: 1px solid #d5dfec; border-radius: 50%; background: transparent; color: #2b3f5c; }
+.theme-toggle:hover { color: #122661; border-color: #3162C4; background: #eef4fc; }
 .theme-toggle svg { width: 18px; height: 18px; }
 .theme-toggle .icon-sun { display: none; }
 [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
@@ -668,3 +668,14 @@ a.member-card-value:hover { color: var(--blue); }
 /* Members: 이메일은 아이디 / @도메인 단위로만 줄바꿈 */
 .member-card-value.member-email-link { overflow-wrap: normal; }
 .member-email-link span { white-space: nowrap; }
+
+/* Dark mode header (reverts header to deep navy #09254b with matching dark-header logo) */
+[data-theme="dark"] .header { background: #09254b; border-bottom-color: #ffffff14; }
+[data-theme="dark"] .nav-menu a { color: #d5e2f5; }
+[data-theme="dark"] .nav-menu a.active, [data-theme="dark"] .nav-menu a:hover { color: #ffffff; border-bottom-color: #a7cbff; }
+[data-theme="dark"] .nav-toggle { color: #ffffff; border-color: #ffffff38; background: transparent; }
+[data-theme="dark"] .theme-toggle { border-color: #ffffff2e; color: #d5e2f5; }
+[data-theme="dark"] .theme-toggle:hover { color: #ffffff; border-color: #a7cbff; background: #ffffff14; }
+@media (max-width: 860px) {
+  [data-theme="dark"] .nav-menu { background: #09254b; border-color: #ffffff1c; box-shadow: 0 16px 36px #061b3740; }
+}
