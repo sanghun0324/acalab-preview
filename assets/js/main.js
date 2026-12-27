@@ -361,27 +361,16 @@ function renderResearchPage(research, site) {
     (c.branches || []).forEach((b, bi) => {
       const li = el("li", "rt-branch");
       li.style.setProperty("--i", bi);
-      const btn = el("button", "rt-node");
-      btn.type = "button";
-      btn.innerHTML = `
+      const link = el("a", "rt-node");
+      const qs = new URLSearchParams({ cat: c.id || "", topic: b.name || "" });
+      link.href = `research-detail.html?${qs.toString()}`;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.innerHTML = `
         <span class="rt-node-name">${safeText(b.name)}</span>
         <span class="rt-node-sub">${safeText(b.desc || "")}</span>
         <span class="rt-arrow" aria-hidden="true">→</span>`;
-      btn.addEventListener("click", () => {
-        const rel = research.filter((r) => (r.topics || []).includes(b.name))
-          .sort((x, y) => (y.highlight === c.title) - (x.highlight === c.title));
-        const topic = {
-          kind: "topic",
-          img: c.imgLight || c.img,
-          kicker: "Research Topic",
-          title: b.name,
-          desc: b.desc,
-          points: b.points,
-          related: rel.map((r, i) => ({ name: r.name || r.title || "", idx: i + 1 })),
-        };
-        getResearchModal().open(`${c.title} · ${b.name}`, [topic, ...rel], 0, btn, null);
-      });
-      li.appendChild(btn);
+      li.appendChild(link);
       ul.appendChild(li);
     });
     row.addEventListener("mouseenter", () => {
@@ -396,6 +385,116 @@ function renderResearchPage(research, site) {
     const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (target) target.scrollIntoView();
   }
+}
+function renderResearchDetailPage(research, site) {
+  const root = document.getElementById("researchDetailRoot");
+  if (!root) return;
+
+  const highlights = (site && site.hero && site.hero.highlights) || [];
+  const allTopics = [];
+  highlights.forEach((h) => {
+    (h.branches || []).forEach((b) => {
+      allTopics.push({ cat: h, branch: b });
+    });
+  });
+
+  const params = new URLSearchParams(location.search);
+  const reqTopic = (params.get("topic") || "").trim().toLowerCase();
+  const reqCat = (params.get("cat") || "").trim().toLowerCase();
+
+  let current = allTopics.find((t) => (t.branch.name || "").toLowerCase() === reqTopic);
+  if (!current && reqCat) {
+    current = allTopics.find((t) => (t.cat.id || "").toLowerCase() === reqCat);
+  }
+  if (!current) current = allTopics[0];
+  if (!current) {
+    root.innerHTML = `<p class="muted">No research topic found.</p>`;
+    return;
+  }
+
+  const { cat, branch } = current;
+  document.title = `${branch.name} | Research | ACA Lab`;
+
+  const rel = (Array.isArray(research) ? research : [])
+    .filter((r) => (r.topics || []).includes(branch.name))
+    .sort((x, y) => (y.highlight === cat.title) - (x.highlight === cat.title));
+
+  // Topic switcher tabs (all 6 topics, underline style matching Publications/Gallery)
+  const tabsHtml = allTopics.map((t) => {
+    const active = t.branch.name === branch.name;
+    const qs = new URLSearchParams({ cat: t.cat.id || "", topic: t.branch.name || "" });
+    return `<a class="seg-btn${active ? " active" : ""}" href="research-detail.html?${qs.toString()}"${active ? ' aria-current="page"' : ""}>${safeText(t.branch.name)}</a>`;
+  }).join("");
+
+  // What we do bullets
+  const ptsHtml = (branch.points || []).map((p) => `<li>${safeText(p)}</li>`).join("");
+
+  // Related projects stacked cleanly on one page
+  const projectsHtml = rel.length
+    ? rel.map((r, idx) => {
+        const title = r.name || r.title || "";
+        const imgSrc = r.img || r.thumb || "";
+        const summaryHtml = Array.isArray(r.summary) && r.summary.length
+          ? `<ul class="rd-list">${r.summary.map((s) => `<li>${safeText(s)}</li>`).join("")}</ul>`
+          : (r.caption ? `<p class="muted">${safeText(r.caption)}</p>` : "");
+        const refsHtml = Array.isArray(r.refs) && r.refs.length
+          ? `<div class="rd-sub">Reference</div><ul class="rd-refs">${r.refs.map((ref) => `<li>${safeText(ref)}</li>`).join("")}</ul>`
+          : "";
+        return `
+          <article class="rd-project">
+            <div class="rd-project-head">
+              <div class="rd-project-meta">
+                <span class="rd-idx">${String(idx + 1).padStart(2, "0")}</span>
+                ${r.group ? `<span class="rd-group">${safeText(r.group)}</span>` : ""}
+              </div>
+              <h3 class="rd-project-title">${safeText(title)}</h3>
+              ${researchVenuesHtml(r)}
+            </div>
+            <div class="rd-project-grid${imgSrc ? "" : " rd-no-media"}">
+              ${imgSrc ? `<figure class="rd-media"><img src="${safeText(imgSrc)}" alt="${safeText(title)}" loading="lazy" decoding="async" /></figure>` : ""}
+              <div class="rd-project-body">
+                <div class="rd-sub">Summary</div>
+                ${summaryHtml}
+                ${refsHtml}
+              </div>
+            </div>
+          </article>`;
+      }).join("")
+    : `<div class="rd-empty">
+         <p class="muted">Hardware prototypes and evaluation platforms under <strong>${safeText(branch.name)}</strong> support our ongoing accelerator projects across the lab.</p>
+         <a class="link" href="publications.html">View related publications →</a>
+       </div>`;
+
+  root.innerHTML = `
+    <div class="rd-breadcrumb">
+      <a class="rd-back" href="research.html">← Back to Research</a>
+      <span class="rd-sep" aria-hidden="true">/</span>
+      <span class="rd-cat-label">${safeText(cat.title)}</span>
+    </div>
+
+    <div class="page-head">
+      <h1>${safeText(branch.name)}</h1>
+      ${branch.desc ? `<p class="muted">${safeText(branch.desc)}</p>` : ""}
+    </div>
+
+    <nav class="filters rd-tabs" aria-label="Research topics">
+      <div class="seg">${tabsHtml}</div>
+    </nav>
+
+    ${ptsHtml ? `
+      <section class="rd-section rd-overview">
+        <h2 class="rd-section-title">What We Do</h2>
+        <ul class="rd-overview-list">${ptsHtml}</ul>
+      </section>` : ""}
+
+    <section class="rd-section rd-projects">
+      <div class="rd-section-head">
+        <h2 class="rd-section-title">Featured Projects</h2>
+        ${rel.length ? `<span class="muted small">${rel.length} project${rel.length > 1 ? "s" : ""}</span>` : ""}
+      </div>
+      <div class="rd-project-list">${projectsHtml}</div>
+    </section>
+  `;
 }
 function renderNews(news) {
   const list = document.getElementById("newsList");
@@ -1661,6 +1760,9 @@ async function main() {
   } else if (page === "research") {
     const research = await fetchJSON("data/research.json");
     renderResearchPage(research, site);
+  } else if (page === "research-detail") {
+    const research = await fetchJSON("data/research.json");
+    renderResearchDetailPage(research, site);
   } else if (page === "publications") {
     const pubs = await fetchJSON("data/publications.json");
     renderPublications(pubs);
