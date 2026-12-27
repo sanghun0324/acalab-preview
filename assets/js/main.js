@@ -595,10 +595,15 @@ function buildPubItem(p, highlightNames) {
     if (p.issue) bits.push(`no. ${p.issue}`);
     if (p.pages) bits.push(`p. ${p.pages}`);
     if (p.pubDate) bits.push(p.pubDate);
+    else if (p.year) bits.push(String(p.year));
     if (p.earlyAccess) bits.push("early access");
     if (bits.length) metaPart = ", " + bits.join(", ");
+  } else {
+    const bits = [];
+    if (p.pages) bits.push(`pp. ${p.pages}`);
+    if (p.year) bits.push(String(p.year));
+    if (bits.length) metaPart = ", " + bits.join(", ");
   }
-  else if (p.pages) metaPart = `, pp. ${p.pages}`; // 학술대회 논문은 페이지만
   where.innerHTML = `<b>${venuePart}</b><span class="pub-where-meta">${safeText(metaPart)}</span>`;
 
   // marks (venue 아래 줄에)
