@@ -307,7 +307,6 @@ h3 { font-size: 1.2rem; }
 /* Top-tier: 로고 하늘색 계열 / CS Outstanding: 흰빛이 도는 연회색 */
 .mark-top-tier { background: #e2f5fb; border-color: #9fd6e8; color: #0b5a74; }
 .mark-cs { background: #fff; border-color: #c9d1dc; color: #4a5566; }
-.mark-scie, .mark-scie-q1 { background: #eaf7ee; border-color: #cfe8d6; color: #14532d; }
 /* 연도 박스(옅은 청회색) 위에서 DOI 버튼이 묻히지 않도록 흰 바탕 + 또렷한 테두리 */
 .pub-badge-row .pub-link { background: #fff; border-color: #b9c9df; }
 [data-theme="dark"] .pub-badge-row .pub-link { background: var(--card-soft); border-color: #34507a; }
@@ -657,7 +656,7 @@ a.member-card-value:hover { color: var(--blue); }
 [data-theme="dark"] .mark { background: #ffffff0d; }
 [data-theme="dark"] .mark-top-tier { background: #0f3340; border-color: #22708a; color: #9fe3f5; }
 [data-theme="dark"] .mark-cs { background: #1c2636; border-color: #354357; color: #c3ccd8; }
-[data-theme="dark"] .mark-scie, [data-theme="dark"] .mark-scie-q1 { background: #15321f; border-color: #2f6b44; color: #a6e3b8; }
+[data-theme="dark"] .mark-scie-q1 { background: #15321f; border-color: #2f6b44; color: #a6e3b8; }
 [data-theme="dark"] .mark-major { background: #3a2a12; border-color: #7a5a25; color: #f5cf8e; }
 [data-theme="dark"] .mark-best-paper-award, [data-theme="dark"] .mark-outstanding-student-paper-award, [data-theme="dark"] .mark-outstanding-paper-award { background: #3f1616; border-color: #b33a3a; color: #ffb4b4; }
 
