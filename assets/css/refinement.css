@@ -373,11 +373,12 @@ h3 { font-size: 1.2rem; }
 .lightbox-nav-btn:hover { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
 .lightbox-count { font-size: .875rem; font-weight: 600; color: var(--muted); min-width: 38px; text-align: center; font-variant-numeric: tabular-nums; }
 .lightbox-count:empty { display: none; }
-/* 가로 양식(최소 가로 사진 749x561 기준 4:3) / 세로 양식(3:4)으로 팝업 프레임 크기 통일 */
-.lightbox-photo { position: relative; overflow: hidden; background: #0d1626; display: flex; align-items: center; justify-content: center; }
-.lightbox-panel.is-landscape .lightbox-photo { width: min(748px, calc(100vw - 28px), calc((100dvh - 150px) * 4 / 3)); aspect-ratio: 4 / 3; }
-.lightbox-panel.is-portrait .lightbox-photo { width: min(480px, calc(100vw - 28px), calc((100dvh - 150px) * 3 / 4)); aspect-ratio: 3 / 4; }
-.lightbox-panel .lightbox-photo img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; object-position: center; display: block; cursor: zoom-in; transform-origin: 0 0; }
+/* 가로 사진은 너비(748px) 통일, 세로 사진은 높이(620px) 통일 — 여백 0% · 잘림 0% */
+.lightbox-photo { position: relative; overflow: hidden; background: var(--card); display: flex; align-items: center; justify-content: center; }
+.lightbox-panel.is-landscape .lightbox-photo { width: min(748px, calc(100vw - 28px), calc((100dvh - 150px) * 4 / 3)); height: auto; }
+.lightbox-panel.is-landscape .lightbox-photo img { width: 100%; height: auto; max-width: none; max-height: none; display: block; cursor: zoom-in; transform-origin: 0 0; }
+.lightbox-panel.is-portrait .lightbox-photo { height: min(620px, calc(100dvh - 150px), calc((100vw - 28px) * 4 / 3)); width: fit-content; }
+.lightbox-panel.is-portrait .lightbox-photo img { height: 100%; width: auto; max-width: none; max-height: none; display: block; cursor: zoom-in; transform-origin: 0 0; }
 .lightbox-panel .lightbox-photo img.zoomed { cursor: grab; touch-action: none; }
 .lightbox-panel .lightbox-photo img.zoomed:active { cursor: grabbing; }
 .lightbox-zoom-btn.active { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
