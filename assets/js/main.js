@@ -67,8 +67,8 @@ function setupThemeToggle() {
     btn.setAttribute("aria-pressed", String(dark));
     if (headerLogo) {
       headerLogo.src = dark
-        ? "assets/img/acalab-logo-header-dark.png?v=20261227-2"
-        : "assets/img/acalab-logo-header.png?v=20261227-2";
+        ? "assets/img/acalab-logo-header-dark.png?v=20261227-4"
+        : "assets/img/acalab-logo-header.png?v=20261227-4";
     }
   };
   btn.addEventListener("click", () => {
