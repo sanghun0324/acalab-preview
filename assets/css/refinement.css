@@ -361,11 +361,13 @@ h3 { font-size: 1.2rem; }
 .mini-nav { opacity: 1; width: 36px; height: 36px; background: #0d284db8; }
 .gallery-item:focus-within { outline: 3px solid #568fee; outline-offset: 4px; }
 .gallery-thumb[tabindex] { cursor: zoom-in; }
-.lightbox-panel { border: 0; background: none; border-radius: 6px; max-height: calc(100dvh - 40px); overflow-y: auto; margin: 20px auto; }
-.lightbox-close { z-index: 2; border-radius: 4px; }
-.lightbox-title { font-weight: 600; }
-/* 창이 사진 크기에 딱 맞는다. 긴 제목이 창을 넓히지 않게 width: 0 + min-width: 100% */
-.lightbox-meta { background: var(--card); padding: 14px 18px 16px; width: 0; min-width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+/* 팝업 사진 영역과 하단 정보/이동 바를 분리 — 하단 바는 사진 크기·비율과 무관하게 항상 화면 하단에 고정 */
+.lightbox.open { display: flex; align-items: center; justify-content: center; padding: 20px 14px 116px; }
+.lightbox-panel { position: relative; z-index: 1; border: 0; background: none; border-radius: 8px; max-height: calc(100dvh - 136px); overflow: hidden; margin: 0; box-shadow: 0 20px 48px rgba(6, 20, 44, 0.35); }
+.lightbox-close { z-index: 2; border-radius: 6px; }
+.lightbox-title { font-weight: 600; font-size: 1rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lightbox-desc { margin-top: 3px; font-size: .875rem; }
+.lightbox-meta { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 2; width: min(760px, calc(100vw - 28px)); background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 12px 32px rgba(6, 20, 44, 0.25); padding: 13px 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .lightbox-info { min-width: 0; }
 .lightbox-meta .tag-row:empty { display: none; }
 .lightbox-nav { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
@@ -373,16 +375,17 @@ h3 { font-size: 1.2rem; }
 .lightbox-nav-btn:hover { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
 .lightbox-count { font-size: .875rem; font-weight: 600; color: var(--muted); min-width: 38px; text-align: center; font-variant-numeric: tabular-nums; }
 .lightbox-count:empty { display: none; }
-/* 가로 사진은 너비(748px) 통일, 세로 사진은 높이(620px) 통일 — 여백 0% · 잘림 0% */
+/* 가로 사진은 너비(760px) 통일, 세로 사진은 높이(640px) 통일 — 여백 0% · 잘림 0% */
 .lightbox-photo { position: relative; overflow: hidden; background: var(--card); display: flex; align-items: center; justify-content: center; }
-.lightbox-panel.is-landscape .lightbox-photo { width: min(748px, calc(100vw - 28px), calc((100dvh - 150px) * 4 / 3)); height: auto; }
+.lightbox-panel.is-landscape .lightbox-photo { width: min(760px, calc(100vw - 28px), calc((100dvh - 140px) * 4 / 3)); height: auto; }
 .lightbox-panel.is-landscape .lightbox-photo img { width: 100%; height: auto; max-width: none; max-height: none; display: block; cursor: zoom-in; transform-origin: 0 0; }
-.lightbox-panel.is-portrait .lightbox-photo { height: min(620px, calc(100dvh - 150px), calc((100vw - 28px) * 4 / 3)); width: fit-content; }
+.lightbox-panel.is-portrait .lightbox-photo { height: min(640px, calc(100dvh - 140px), calc((100vw - 28px) * 4 / 3)); width: fit-content; }
 .lightbox-panel.is-portrait .lightbox-photo img { height: 100%; width: auto; max-width: none; max-height: none; display: block; cursor: zoom-in; transform-origin: 0 0; }
 .lightbox-panel .lightbox-photo img.zoomed { cursor: grab; touch-action: none; }
 .lightbox-panel .lightbox-photo img.zoomed:active { cursor: grabbing; }
 @media (max-width: 560px) {
-  .lightbox-meta { padding: 12px 14px 14px; gap: 12px; }
+  .lightbox.open { padding: 14px 12px 104px; }
+  .lightbox-meta { bottom: 14px; width: calc(100vw - 24px); padding: 11px 14px; gap: 12px; }
   .lightbox-nav-btn { width: 34px; height: 34px; font-size: .9375rem; }
 }
 .footer { background: #f4f7fc; padding: 36px 0; }
