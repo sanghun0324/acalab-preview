@@ -653,6 +653,12 @@ a.member-card-value:hover { color: var(--blue); }
 /* 해/달 전환 버튼 (main.js가 헤더에 추가) */
 .nav-menu { margin-left: auto; }
 @media (min-width: 861px) { .theme-toggle { margin-left: 16px; } }
+/* 넓은 화면: 로고를 화면 왼쪽 끝과 메뉴 사이 여백의 가운데에 둠. 메뉴 오른쪽 끝은 본문과 맞춘 채 유지 */
+@media (min-width: 1281px) {
+  .nav:has(.nav-menu) { max-width: none; margin: 0; padding-left: 24px; padding-right: calc((100% - var(--max)) / 2 + 36px); }
+  .nav:has(.nav-menu) .brand { margin-inline: auto; }
+  .nav-menu { margin-left: 0; }
+}
 .theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 36px; height: 36px; padding: 0; border: 1px solid #d5dfec; border-radius: 50%; background: transparent; color: #2b3f5c; }
 .theme-toggle:hover { color: #122661; border-color: #3162C4; background: #eef4fc; }
 .theme-toggle svg { width: 18px; height: 18px; }
