@@ -57,7 +57,7 @@ h3 { font-size: 1.2rem; }
 /* 로고 PNG(960x446)에서 아래 "ACA LAB" 글자를 빼고 심볼(884x303, 왼쪽 38 / 위 42)만 보이게 자름 */
 .brand-mark { width: 62px; height: auto; aspect-ratio: 884 / 303; border-radius: 0; flex-shrink: 0; display: block; }
 .brand-mark img { width: 108.6%; max-width: none; height: auto; margin: -4.75% 0 0 -4.3%; }
-.brand-name { font-size: 1.25rem; font-weight: 700; letter-spacing: 0; line-height: 1; white-space: nowrap; color: #122661; }
+.brand-name { font-size: 1.625rem; font-weight: 700; letter-spacing: 0; line-height: 1; white-space: nowrap; color: #122661; }
 /* "Algorithm, Circuits, Architecture" 워드마크 이미지 (assets/img/aca-wordmark.png) */
 .nav-menu { gap: 64px; }
 .nav-menu a { padding: 6px 0 5px; border-radius: 0; font-size: 1.0625rem; font-weight: 500; color: #2b3f5c; border-bottom: 2px solid transparent; }
@@ -421,7 +421,7 @@ h3 { font-size: 1.2rem; }
   .container { padding-inline: 20px; }
   .brand { gap: 10px; }
   .brand-mark { width: 54px; }
-  .brand-name { font-size: 1.125rem; }
+  .brand-name { font-size: 1.375rem; }
   .nav { gap: 10px; }
   .nav-toggle { padding: 8px 11px; }
   .kicker { font-size: .75rem; letter-spacing: .07em; margin-bottom: 20px; }
