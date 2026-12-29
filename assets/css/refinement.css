@@ -53,7 +53,7 @@ h3 { font-size: 1.2rem; }
 .header { background: #ffffff; border-bottom: 1px solid var(--line); font-family: "Space Grotesk", var(--font); }
 .nav { min-height: 88px; gap: 24px; }
 /* 로고와 "ACA Lab" 크기는 .brand의 font-size 하나로 같이 조절됨 (전체 폭 약 6.9em) */
-.brand { gap: .35em; min-width: 0; font-size: 34px; }
+.brand { gap: .35em; min-width: 0; font-size: 30px; }
 .brand:hover { text-decoration: none; }
 /* 로고 PNG(960x446)에서 아래 "ACA LAB" 글자를 빼고 심볼(884x303, 왼쪽 38 / 위 42)만 보이게 자름 */
 .brand-mark { width: 2.6em; height: auto; aspect-ratio: 884 / 303; border-radius: 0; flex-shrink: 0; display: block; }
@@ -397,7 +397,7 @@ h3 { font-size: 1.2rem; }
 
 /* 메뉴가 로고 옆 "ACA Lab"과 겹치지 않고 한 줄로 들어가게 */
 @media (max-width: 1180px) { .nav-menu { gap: 30px; } }
-@media (max-width: 1050px) { .nav-menu { gap: 18px; } .brand { font-size: min(34px, calc((100vw - 700px) / 6.9)); } }
+@media (max-width: 1050px) { .nav-menu { gap: 18px; } .brand { font-size: min(30px, calc((100vw - 700px) / 6.9)); } }
 @media (max-width: 1050px) {
   .hero-grid { gap: 36px; }
   .member-grid { grid-template-columns: 1fr; }
@@ -405,7 +405,7 @@ h3 { font-size: 1.2rem; }
 @media (max-width: 860px) {
   .container { padding-inline: 24px; }
   .nav { min-height: 76px; }
-  .brand { font-size: 31px; }
+  .brand { font-size: 28px; }
   .nav-menu { top: 76px; right: 24px; width: min(280px, calc(100vw - 48px)); padding: 12px 20px; border-radius: 5px; gap: 0; align-items: stretch; background: #ffffff; border: 1px solid var(--line); box-shadow: 0 16px 36px #061b371c; }
   .nav-menu a { display: block; width: fit-content; padding: 8px 0 5px; }
   .hero { padding: 48px 0 38px; }
@@ -420,7 +420,7 @@ h3 { font-size: 1.2rem; }
 }
 @media (max-width: 560px) {
   .container { padding-inline: 20px; }
-  .brand { font-size: clamp(20px, calc((100vw - 172px) / 7.6), 31px); }
+  .brand { font-size: clamp(20px, calc((100vw - 172px) / 8.4), 28px); }
   .nav { gap: 10px; }
   .nav-toggle { padding: 8px 11px; }
   .kicker { font-size: .75rem; letter-spacing: .07em; margin-bottom: 20px; }
