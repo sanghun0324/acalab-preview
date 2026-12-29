@@ -52,10 +52,10 @@ h3 { font-size: 1.2rem; }
 /* A quiet masthead, with a precise underline instead of navigation pills. */
 .header { background: #ffffff; border-bottom: 1px solid var(--line); font-family: "Space Grotesk", var(--font); }
 .nav { min-height: 88px; gap: 24px; }
-.brand { gap: 12px; min-width: 0; }
+.brand { gap: 10px; min-width: 0; }
 .brand:hover { text-decoration: none; }
 /* 로고 PNG(960x446)에서 아래 "ACA LAB" 글자를 빼고 심볼(884x303, 왼쪽 38 / 위 42)만 보이게 자름 */
-.brand-mark { width: 82px; height: auto; aspect-ratio: 884 / 303; border-radius: 0; flex-shrink: 0; display: block; }
+.brand-mark { width: 62px; height: auto; aspect-ratio: 884 / 303; border-radius: 0; flex-shrink: 0; display: block; }
 .brand-mark img { width: 108.6%; max-width: none; height: auto; margin: -4.75% 0 0 -4.3%; }
 .brand-name { font-size: 1.25rem; font-weight: 700; letter-spacing: 0; line-height: 1; white-space: nowrap; color: #122661; }
 /* "Algorithm, Circuits, Architecture" 워드마크 이미지 (assets/img/aca-wordmark.png) */
@@ -404,7 +404,7 @@ h3 { font-size: 1.2rem; }
 @media (max-width: 860px) {
   .container { padding-inline: 24px; }
   .nav { min-height: 76px; }
-  .brand-mark { width: 74px; }
+  .brand-mark { width: 58px; }
   .nav-menu { top: 76px; right: 24px; width: min(280px, calc(100vw - 48px)); padding: 12px 20px; border-radius: 5px; gap: 0; align-items: stretch; background: #ffffff; border: 1px solid var(--line); box-shadow: 0 16px 36px #061b371c; }
   .nav-menu a { display: block; width: fit-content; padding: 8px 0 5px; }
   .hero { padding: 48px 0 38px; }
@@ -420,7 +420,7 @@ h3 { font-size: 1.2rem; }
 @media (max-width: 560px) {
   .container { padding-inline: 20px; }
   .brand { gap: 10px; }
-  .brand-mark { width: 68px; }
+  .brand-mark { width: 54px; }
   .brand-name { font-size: 1.125rem; }
   .nav { gap: 10px; }
   .nav-toggle { padding: 8px 11px; }
