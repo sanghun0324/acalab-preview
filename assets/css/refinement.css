@@ -363,15 +363,14 @@ h3 { font-size: 1.2rem; }
 .lightbox-wrap { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(760px, calc(100vw - 28px)); }
 .lightbox-stage { width: 100%; height: min(620px, calc(100dvh - 124px)); display: flex; align-items: flex-end; justify-content: center; }
 .lightbox-panel { position: relative; z-index: 1; border: 0; background: none; border-radius: 8px; max-height: 100%; overflow: hidden; margin: 0; box-shadow: 0 18px 44px rgba(6, 20, 44, 0.32); }
-.lightbox-close { z-index: 2; border-radius: 6px; }
 .lightbox-title { font-weight: 600; font-size: 1rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .lightbox-desc { margin-top: 3px; font-size: .875rem; }
 .lightbox-meta { width: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 28px rgba(6, 20, 44, 0.22); padding: 13px 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .lightbox-info { min-width: 0; }
 .lightbox-meta .tag-row:empty { display: none; }
 .lightbox-nav { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
-.lightbox-nav-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; padding: 0; border-radius: 8px; border: 1px solid var(--line); background: var(--bg-soft); color: var(--text); font-size: 1rem; line-height: 1; cursor: pointer; transition: background .15s ease, border-color .15s ease, color .15s ease; }
-.lightbox-nav-btn:hover { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-dark); }
+.lightbox-nav-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; padding: 0; border: 0; background: none; color: var(--text); font-size: 1rem; line-height: 1; cursor: pointer; transition: color .15s ease; }
+.lightbox-nav-btn:hover { color: var(--blue); }
 .lightbox-count { font-size: .875rem; font-weight: 600; color: var(--muted); min-width: 38px; text-align: center; font-variant-numeric: tabular-nums; }
 .lightbox-count:empty { display: none; }
 /* 가로 사진은 너비(760px) 통일, 세로 사진은 높이(620px) 통일 — 여백 0% · 잘림 0% */
@@ -387,6 +386,8 @@ h3 { font-size: 1.2rem; }
   .lightbox-wrap { width: calc(100vw - 24px); gap: 10px; }
   .lightbox-stage { height: min(500px, calc(100dvh - 108px)); }
   .lightbox-meta { padding: 11px 14px; gap: 12px; }
+  .lightbox-title { white-space: normal; }
+  .lightbox-nav { gap: 0; margin-right: -8px; }
   .lightbox-nav-btn { width: 34px; height: 34px; font-size: .9375rem; }
 }
 .footer { background: #f4f7fc; padding: 14px 0; }
@@ -707,7 +708,7 @@ a.member-card-value:hover { color: var(--blue); }
   [data-theme="dark"] .nav-menu .nav-submenu a { color: #b5c8e4; }
   [data-theme="dark"] .nav-menu .nav-submenu a:hover { background: transparent; color: #ffffff; }
 }
-[data-theme="dark"] .lightbox-nav-btn:hover { background: #1d3355; border-color: #7fb2ff; color: #ffffff; }
+[data-theme="dark"] .lightbox-nav-btn:hover { color: #7fb2ff; }
 [data-theme="dark"] .seg-btn:hover { color: #ffffff; background: transparent; border: 0; border-bottom: 2px solid #4a6a99; }
 [data-theme="dark"] .seg-btn.active, [data-theme="dark"] .seg-btn.active:hover { background: transparent; border: 0; border-bottom: 2px solid #7fb2ff; color: #ffffff; font-weight: 700; }
 [data-theme="dark"] .pub-year.gallery-year { background: transparent; border-color: transparent; }
